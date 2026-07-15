@@ -1,0 +1,4242 @@
+[
+  {
+    "ID": 1,
+    "Real Name": "2015 Lamborghini Huracan DMC",
+    "In-Game Name": "Pegassi Tempesta",
+    "Category": "Super",
+    "Spawn Name": "tempesta",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-lamborghini-huracan-dmc-affari"
+  },
+  {
+    "ID": 2,
+    "Real Name": "2016 Lamborghini Aventador Roadster",
+    "In-Game Name": "Pegassi Zentorno",
+    "Category": "Super",
+    "Spawn Name": "zentorno",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-lamborghini-aventador-lp750-4-superveioce-roadster-se7enmoon"
+  },
+  {
+    "ID": 3,
+    "Real Name": "Ferrari 458 Italia",
+    "In-Game Name": "Grotti Turismo R",
+    "Category": "Super",
+    "Spawn Name": "turismor",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-458-italia-autovista-add-on-replace"
+  },
+  {
+    "ID": 4,
+    "Real Name": "Ferrari 488 GTS",
+    "In-Game Name": "Grotti Furia",
+    "Category": "Super",
+    "Spawn Name": "furia",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-488-gts-addon-replace-tuner"
+  },
+  {
+    "ID": 5,
+    "Real Name": "2020 Ferrari F8 Tributo",
+    "In-Game Name": "Grotti Itali RSX",
+    "Category": "Sports",
+    "Spawn Name": "italirsx",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-ferrari-f8-tributo-add-on"
+  },
+  {
+    "ID": 6,
+    "Real Name": "2013 Audi R8 V10 PPI Razor",
+    "In-Game Name": "Obey 9F",
+    "Category": "Sports",
+    "Spawn Name": "ninef",
+    "URL": "https://www.gta5-mods.com/vehicles/2013-audi-r8-v10-ppi-razor-tuning-add-on"
+  },
+  {
+    "ID": 7,
+    "Real Name": "2017 McLaren 720S",
+    "In-Game Name": "Progen Emerus",
+    "Category": "Super",
+    "Spawn Name": "emerus",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-mclaren-720s-add-on-tuning-hq"
+  },
+  {
+    "ID": 8,
+    "Real Name": "2015 McLaren 570S",
+    "In-Game Name": "Progen Itali GTB",
+    "Category": "Super",
+    "Spawn Name": "italigtb",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-mclaren-570s"
+  },
+  {
+    "ID": 9,
+    "Real Name": "Chevrolet Corvette C8",
+    "In-Game Name": "Invetero Coquette D10",
+    "Category": "Sports",
+    "Spawn Name": "coquette4",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-corvette-c8-mansaug-replace-add-on-template-multi-livery-digital-dials"
+  },
+  {
+    "ID": 10,
+    "Real Name": "2015 Nissan GT-R 35 Nismo",
+    "In-Game Name": "Annis Elegy RH8",
+    "Category": "Sports",
+    "Spawn Name": "elegy2",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-nissan-gt-r-35-nismo-add-on-replace-animated"
+  },
+  {
+    "ID": 11,
+    "Real Name": "Mercedes-Benz AMG GT-R",
+    "In-Game Name": "Benefactor Schlagen GT",
+    "Category": "Sports",
+    "Spawn Name": "schlagen",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-amg-gt-r-2017"
+  },
+  {
+    "ID": 12,
+    "Real Name": "1999 Dodge Viper GTS ACR",
+    "In-Game Name": "Bravado Banshee 900R",
+    "Category": "Super",
+    "Spawn Name": "banshee2",
+    "URL": "https://www.gta5-mods.com/vehicles/1999-dodge-viper-gts-acr"
+  },
+  {
+    "ID": 13,
+    "Real Name": "2019 Aston Martin Vantage",
+    "In-Game Name": "Dewbauchee Specter",
+    "Category": "Sports",
+    "Spawn Name": "specter",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-aston-martin-vantage-add-on-replace"
+  },
+  {
+    "ID": 14,
+    "Real Name": "2018 Dodge Challenger Demon",
+    "In-Game Name": "Bravado Gauntlet Hellfire",
+    "Category": "Muscle",
+    "Spawn Name": "hellfire",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-dodge-challenger-srt-demon-libertywalk-add-on"
+  },
+  {
+    "ID": 15,
+    "Real Name": "2015 Ford Mustang GT",
+    "In-Game Name": "Vapid Dominator",
+    "Category": "Muscle",
+    "Spawn Name": "dominator",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-ford-mustang-gt"
+  },
+  {
+    "ID": 16,
+    "Real Name": "Chevrolet Camaro ZL1 2017",
+    "In-Game Name": "Declasse Vigero ZX",
+    "Category": "Muscle",
+    "Spawn Name": "vigero2",
+    "URL": "https://www.gta5-mods.com/vehicles/hennessey-camaro-exorcist"
+  },
+  {
+    "ID": 17,
+    "Real Name": "Toyota Supra",
+    "In-Game Name": "Dinka Jester RR",
+    "Category": "Sports",
+    "Spawn Name": "jester4",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-supra-add-on-stock-more-tuning"
+  },
+  {
+    "ID": 18,
+    "Real Name": "2016 Nissan 370Z Nismo",
+    "In-Game Name": "Annis Euros",
+    "Category": "Sports",
+    "Spawn Name": "euros",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-nissan-370z-nismo-z34"
+  },
+  {
+    "ID": 19,
+    "Real Name": "2003 Nissan 350Z",
+    "In-Game Name": "Maibatsu Penumbra",
+    "Category": "Sports",
+    "Spawn Name": "penumbra",
+    "URL": "https://www.gta5-mods.com/vehicles/2003-nissan-350z-replace-add-on-tuning"
+  },
+  {
+    "ID": 20,
+    "Real Name": "Toyota GT-86",
+    "In-Game Name": "Karin S95",
+    "Category": "Sports",
+    "Spawn Name": "20",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-gt-86-beta"
+  },
+  {
+    "ID": 21,
+    "Real Name": "Subaru BRZ Rocket Bunny",
+    "In-Game Name": "Karin Previon",
+    "Category": "Coupes",
+    "Spawn Name": "previon",
+    "URL": "https://www.gta5-mods.com/vehicles/subaru-brz-rocket-bunny-v3-replace-add-on-livery-support"
+  },
+  {
+    "ID": 22,
+    "Real Name": "BMW M4 F82 2015",
+    "In-Game Name": "Übermacht Cypher",
+    "Category": "Sports",
+    "Spawn Name": "cypher",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-m4-f82-2015-add-on-replace-animated"
+  },
+  {
+    "ID": 23,
+    "Real Name": "Mercedes-Benz C-Class W205",
+    "In-Game Name": "Benefactor Schafter V12",
+    "Category": "Sports",
+    "Spawn Name": "schafter2",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-c-class-w205-2014-unlocked"
+  },
+  {
+    "ID": 24,
+    "Real Name": "Audi TT RS 2013",
+    "In-Game Name": "Obey 8F Drafter",
+    "Category": "Sports",
+    "Spawn Name": "drafter",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-tt-rs-2013"
+  },
+  {
+    "ID": 25,
+    "Real Name": "2016 Cadillac CTS-V",
+    "In-Game Name": "Albany V-STR",
+    "Category": "Sports",
+    "Spawn Name": "vstr",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-cadillac-cts-v"
+  },
+  {
+    "ID": 26,
+    "Real Name": "2016 Cadillac ATS-V Coupe",
+    "In-Game Name": "Albany Alpha",
+    "Category": "Sports",
+    "Spawn Name": "alpha",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-cadillac-ats-v-coupe-add-on-replace"
+  },
+  {
+    "ID": 27,
+    "Real Name": "2015 Lexus RCF",
+    "In-Game Name": "Emperor Vectre",
+    "Category": "Sports",
+    "Spawn Name": "vectre",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-lexus-rcf-add-on-rocketbunny"
+  },
+  {
+    "ID": 28,
+    "Real Name": "2018 Lexus LC 500",
+    "In-Game Name": "Ocelot Pariah",
+    "Category": "Sports",
+    "Spawn Name": "pariah",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-lexus-lc-500-add-on-tuning-hq"
+  },
+  {
+    "ID": 29,
+    "Real Name": "2020 Toyota Supra GR Launch Edition A90",
+    "In-Game Name": "Fathom FR36",
+    "Category": "Coupes",
+    "Spawn Name": "fr36",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-toyota-supra-gr-a90-add-on-replace-fivem"
+  },
+  {
+    "ID": 30,
+    "Real Name": "Honda Civic Type R EK9",
+    "In-Game Name": "Dinka Blista Kanjo",
+    "Category": "Compacts",
+    "Spawn Name": "kanjo",
+    "URL": "https://www.gta5-mods.com/vehicles/honda-civic-type-r-ek9"
+  },
+  {
+    "ID": 31,
+    "Real Name": "2013 Hyundai Genesis",
+    "In-Game Name": "Bollokan Prairie",
+    "Category": "Compacts",
+    "Spawn Name": "prairie",
+    "URL": "https://www.gta5-mods.com/vehicles/2013-hyundai-genesis"
+  },
+  {
+    "ID": 32,
+    "Real Name": "Hyundai Veloster N 18",
+    "In-Game Name": "Dinka Blista Kanjo SJ",
+    "Category": "Compacts",
+    "Spawn Name": "kanjosj",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-veloster-n-18-add-on-template"
+  },
+  {
+    "ID": 33,
+    "Real Name": "Kia Cerato 17",
+    "In-Game Name": "Karin Asterope",
+    "Category": "Sedans",
+    "Spawn Name": "asterope",
+    "URL": "https://www.gta5-mods.com/vehicles/kia-cerato-17"
+  },
+  {
+    "ID": 34,
+    "Real Name": "2006 Volkswagen Golf GTI V",
+    "In-Game Name": "BF Club",
+    "Category": "Compacts",
+    "Spawn Name": "club",
+    "URL": "https://www.gta5-mods.com/vehicles/2006-volkswagen-golf-gti-v"
+  },
+  {
+    "ID": 35,
+    "Real Name": "2025 Volkswagen Golf R",
+    "In-Game Name": "Dinka Blista",
+    "Category": "Compacts",
+    "Spawn Name": "blista",
+    "URL": "https://www.gta5-mods.com/vehicles/2025-volkswagen-golf-r-add-on-tuning-extras-animated-vehfuncs-v"
+  },
+  {
+    "ID": 36,
+    "Real Name": "Jaguar F-Type R SVR",
+    "In-Game Name": "Ocelot F620",
+    "Category": "Coupes",
+    "Spawn Name": "f620",
+    "URL": "https://www.gta5-mods.com/vehicles/jaguar-f-type-r-svr"
+  },
+  {
+    "ID": 37,
+    "Real Name": "2019 BMW Z4 M40i",
+    "In-Game Name": "Übermacht Zion Cabrio",
+    "Category": "Coupes",
+    "Spawn Name": "zion2",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-bmw-z4-m40i-goc-peng00820"
+  },
+  {
+    "ID": 38,
+    "Real Name": "2017 Audi S5",
+    "In-Game Name": "Obey Tailgater S",
+    "Category": "Sedans",
+    "Spawn Name": "tailgater2",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-audi-s5"
+  },
+  {
+    "ID": 39,
+    "Real Name": "Nissan Skyline GT-R BNR34",
+    "In-Game Name": "Annis Elegy Retro Custom",
+    "Category": "Sports",
+    "Spawn Name": "elegy",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-skyline-gt-r-bnr34-yca-y97y"
+  },
+  {
+    "ID": 40,
+    "Real Name": "RX-7 FD3S LHD",
+    "In-Game Name": "Annis ZR350",
+    "Category": "Sports",
+    "Spawn Name": "zr350",
+    "URL": "https://www.gta5-mods.com/vehicles/rx-7-fd3s-lhd-addon"
+  },
+  {
+    "ID": 41,
+    "Real Name": "Toyota Celica GT-Four 1994",
+    "In-Game Name": "Karin Calico GTF",
+    "Category": "Sports",
+    "Spawn Name": "calico",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-celica-gt-four-st205-1994-add-on-replace-tuning-template-oiv-lhd"
+  },
+  {
+    "ID": 42,
+    "Real Name": "BMW E36",
+    "In-Game Name": "Übermacht Sentinel Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "sentinel3",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-e36"
+  },
+  {
+    "ID": 43,
+    "Real Name": "91 BMW E30 M3",
+    "In-Game Name": "Übermacht Zion Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "zion3",
+    "URL": "https://www.gta5-mods.com/vehicles/91-bmw-e30-m3"
+  },
+  {
+    "ID": 44,
+    "Real Name": "Mercedes-Benz 190E 2.5",
+    "In-Game Name": "Benefactor Vorschlaghammer",
+    "Category": "Sedans",
+    "Spawn Name": "vorschlaghammer",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-190e-2-5"
+  },
+  {
+    "ID": 45,
+    "Real Name": "Mercedes-Benz SL 63 AMG",
+    "In-Game Name": "Benefactor Surano",
+    "Category": "Sports",
+    "Spawn Name": "surano",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-sl-63-amg-add-on-tuning"
+  },
+  {
+    "ID": 46,
+    "Real Name": "1993 Mercedes-Benz 600 SL R129",
+    "In-Game Name": "Benefactor Feltzer",
+    "Category": "Sports",
+    "Spawn Name": "feltzer3",
+    "URL": "https://www.gta5-mods.com/vehicles/1993-mercedes-benz-600-sl-r129-pfl-add-on-replace-extras-tuning"
+  },
+  {
+    "ID": 47,
+    "Real Name": "Volkswagen Golf MK1 GTI",
+    "In-Game Name": "Declasse Rhapsody",
+    "Category": "Compacts",
+    "Spawn Name": "rhapsody",
+    "URL": "https://www.gta5-mods.com/vehicles/volkswagen-golf-mk1-gti-hitmanniko"
+  },
+  {
+    "ID": 48,
+    "Real Name": "Porsche 911 GT3 RS",
+    "In-Game Name": "Pfister Comet S2",
+    "Category": "Sports",
+    "Spawn Name": "comet6",
+    "URL": "https://www.gta5-mods.com/vehicles/porsche-911-gt3-rs-engine-sound-oiv-add-on-fivem"
+  },
+  {
+    "ID": 49,
+    "Real Name": "Hyundai Elantra 2017",
+    "In-Game Name": "Karin Kuruma",
+    "Category": "Sports",
+    "Spawn Name": "kuruma",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-elantra-2017"
+  },
+  {
+    "ID": 50,
+    "Real Name": "Kia Forte Cerato Koup",
+    "In-Game Name": "Übermacht Zion",
+    "Category": "Coupes",
+    "Spawn Name": "zion",
+    "URL": "https://www.gta5-mods.com/vehicles/kia-forte-cerato-koup"
+  },
+  {
+    "ID": 51,
+    "Real Name": "Nissan Sentra B13 / Tsuru",
+    "In-Game Name": "Karin Intruder",
+    "Category": "Sedans",
+    "Spawn Name": "intruder",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-sentra-b13-v16-tsuru-sunny-b13-add-on-tuning"
+  },
+  {
+    "ID": 52,
+    "Real Name": "2015 Mazda 3 S Sedan",
+    "In-Game Name": "Dinka Sugoi",
+    "Category": "Sports",
+    "Spawn Name": "sugoi",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-mazda-3-s-sedan-hatchback-replace"
+  },
+  {
+    "ID": 53,
+    "Real Name": "Mitsubishi Lancer Evolution X",
+    "In-Game Name": "Karin Sultan",
+    "Category": "Sports",
+    "Spawn Name": "sultan",
+    "URL": "https://www.gta5-mods.com/vehicles/mitsubishi-lancer-evolution-x-fq-400"
+  },
+  {
+    "ID": 54,
+    "Real Name": "Changan Eado Plus 280T",
+    "In-Game Name": "Cheval Fugitive",
+    "Category": "Sedans",
+    "Spawn Name": "fugitive",
+    "URL": "https://www.gta5-mods.com/vehicles/changan-eado-plus-280t-add-on-interior-paint-dirt"
+  },
+  {
+    "ID": 55,
+    "Real Name": "Chevrolet Cruze RS 2018",
+    "In-Game Name": "Declasse Premier",
+    "Category": "Sedans",
+    "Spawn Name": "premier",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-cruze-rs-2018"
+  },
+  {
+    "ID": 56,
+    "Real Name": "Ford Focus RS 2017",
+    "In-Game Name": "Vapid Flash GT",
+    "Category": "Sports",
+    "Spawn Name": "flashgt",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-focus-rs-2017-add-on-replace-tuning-template-multi-livery"
+  },
+  {
+    "ID": 57,
+    "Real Name": "2012 Volkswagen Jetta 2.0",
+    "In-Game Name": "Obey Tailgater",
+    "Category": "Sedans",
+    "Spawn Name": "tailgater",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-volkswagen-jetta-2-0"
+  },
+  {
+    "ID": 58,
+    "Real Name": "Renault Fluence",
+    "In-Game Name": "Declasse Asea",
+    "Category": "Sedans",
+    "Spawn Name": "asea",
+    "URL": "https://www.gta5-mods.com/vehicles/renault-fluence-turkish-mods-spec-v2-addon-wipers-oiv"
+  },
+  {
+    "ID": 59,
+    "Real Name": "2005 Renault Clio",
+    "In-Game Name": "Tropos Rallye",
+    "Category": "Sports Classic",
+    "Spawn Name": "tropos",
+    "URL": "https://www.gta5-mods.com/vehicles/2005-renault-clio"
+  },
+  {
+    "ID": 60,
+    "Real Name": "Peugeot 206 GT",
+    "In-Game Name": "Obey Omnis",
+    "Category": "Sports",
+    "Spawn Name": "omnis",
+    "URL": "https://www.gta5-mods.com/vehicles/peugeot-206-gt"
+  },
+  {
+    "ID": 61,
+    "Real Name": "2012 Chrysler 300 SRT8",
+    "In-Game Name": "Albany Washington",
+    "Category": "Sedans",
+    "Spawn Name": "washington",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-chrysler-300-srt8-hitmanniko"
+  },
+  {
+    "ID": 62,
+    "Real Name": "1996 Chevrolet Impala SS",
+    "In-Game Name": "Declasse Impaler SZ",
+    "Category": "Sedans",
+    "Spawn Name": "impaler5",
+    "URL": "https://www.gta5-mods.com/vehicles/1996-chevrolet-impala-ss"
+  },
+  {
+    "ID": 63,
+    "Real Name": "Ford Fusion Titanium 2015",
+    "In-Game Name": "Vapid Stanier",
+    "Category": "Sedans",
+    "Spawn Name": "stanier",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-fusion-titanium-2015"
+  },
+  {
+    "ID": 64,
+    "Real Name": "Ford Taurus 2023",
+    "In-Game Name": "Albany Primo",
+    "Category": "Sedans",
+    "Spawn Name": "primo",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-taurus-2023-add-on-fivem-unlocked"
+  },
+  {
+    "ID": 65,
+    "Real Name": "2019 Toyota Avalon XLE",
+    "In-Game Name": "Karin Asterope GZ",
+    "Category": "Sedans",
+    "Spawn Name": "asterope2",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-toyota-avalon-xle-beta"
+  },
+  {
+    "ID": 66,
+    "Real Name": "2022 Nissan Maxima SR",
+    "In-Game Name": "Declasse Merit",
+    "Category": "Sedans",
+    "Spawn Name": "merit",
+    "URL": "https://www.gta5-mods.com/vehicles/2022-nissan-maxima-sr-add-on-replace"
+  },
+  {
+    "ID": 67,
+    "Real Name": "Hyundai Azera 2022",
+    "In-Game Name": "Enus Cognoscenti 55",
+    "Category": "Sedans",
+    "Spawn Name": "cog55",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-azera-2022-replace-addon-unlocked"
+  },
+  {
+    "ID": 68,
+    "Real Name": "Mercedes-Benz E-Class W210",
+    "In-Game Name": "Benefactor Glendale",
+    "Category": "Sedans",
+    "Spawn Name": "glendale",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-e-class-w210"
+  },
+  {
+    "ID": 69,
+    "Real Name": "Mercedes-Benz E-Class AMG 2023",
+    "In-Game Name": "Benefactor Schafter LWB",
+    "Category": "Sedans",
+    "Spawn Name": "schafter3",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-e-class-amg-2023"
+  },
+  {
+    "ID": 70,
+    "Real Name": "Audi A6 2015",
+    "In-Game Name": "Obey Omnis e-GT",
+    "Category": "Sports",
+    "Spawn Name": "omnisegt",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-a6-2015-add-on-replace"
+  },
+  {
+    "ID": 71,
+    "Real Name": "Audi A8 Dragon777",
+    "In-Game Name": "Enus Cognoscenti",
+    "Category": "Sedans",
+    "Spawn Name": "cognoscenti",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-a8-dragon777"
+  },
+  {
+    "ID": 72,
+    "Real Name": "Bentley Continental GT 2014",
+    "In-Game Name": "Enus Cognoscenti Cabrio",
+    "Category": "Coupes",
+    "Spawn Name": "cogcabrio",
+    "URL": "https://www.gta5-mods.com/vehicles/bentley-continental-gt-2014-replace"
+  },
+  {
+    "ID": 73,
+    "Real Name": "Rollse-Royse Wraith",
+    "In-Game Name": "Enus Windsor",
+    "Category": "Coupes",
+    "Spawn Name": "windsor",
+    "URL": "https://www.gta5-mods.com/vehicles/rollse-royse-wraith-add-on-replace-animated-by-anertee"
+  },
+  {
+    "ID": 74,
+    "Real Name": "Mercedes-Benz 2022 S-Class S500",
+    "In-Game Name": "Emperor Revolter",
+    "Category": "Sports",
+    "Spawn Name": "revolter",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-2022-s-class-s500-w223-amg-line-add-on"
+  },
+  {
+    "ID": 75,
+    "Real Name": "Mercedes-Benz E-Class E350e",
+    "In-Game Name": "Lampadati Cinquemila",
+    "Category": "Sedans",
+    "Spawn Name": "cinquemila",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-e-class-e350e-2016-abo3adl-skull_v"
+  },
+  {
+    "ID": 76,
+    "Real Name": "Pontiac GTO 2006",
+    "In-Game Name": "Imponte Ruiner",
+    "Category": "Muscle",
+    "Spawn Name": "ruiner",
+    "URL": "https://www.gta5-mods.com/vehicles/pontiac-gto-2006-add-on-replace-extras"
+  },
+  {
+    "ID": 77,
+    "Real Name": "Plymouth Barracuda Fast 7",
+    "In-Game Name": "Bravado Gauntlet Classic",
+    "Category": "Muscle",
+    "Spawn Name": "gauntlet3",
+    "URL": "https://www.gta5-mods.com/vehicles/plymouth-barracuda-fast-7-bozdemirt"
+  },
+  {
+    "ID": 78,
+    "Real Name": "Plymouth Road Runner",
+    "In-Game Name": "Imponte Beater Dukes",
+    "Category": "Muscle",
+    "Spawn Name": "beaterduke",
+    "URL": "https://www.gta5-mods.com/vehicles/plymouth-road-runner-from-fast-and-furious-7-add-on-vehfuncs-v"
+  },
+  {
+    "ID": 79,
+    "Real Name": "1966 Chevrolet II Nova SS",
+    "In-Game Name": "Declasse Vamos",
+    "Category": "Muscle",
+    "Spawn Name": "vamos",
+    "URL": "https://www.gta5-mods.com/vehicles/1966-chevrolet-ii-nova-ss-tuning"
+  },
+  {
+    "ID": 80,
+    "Real Name": "2014 Pontiac G8 Concept",
+    "In-Game Name": "Bravado Buffalo",
+    "Category": "Sports",
+    "Spawn Name": "buffalo",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-pontiac-g8-concept"
+  },
+  {
+    "ID": 81,
+    "Real Name": "2017 Toyota Fortuner SW4",
+    "In-Game Name": "Dundreary Landstalker XL",
+    "Category": "SUVs",
+    "Spawn Name": "landstalker2",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-toyota-fortuner-sw4-add-on-replace-five-m"
+  },
+  {
+    "ID": 82,
+    "Real Name": "Toyota RAV4 XA20",
+    "In-Game Name": "Karin BeeJay XL",
+    "Category": "SUVs",
+    "Spawn Name": "bjxl",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-rav4-xa20-add-on-replace"
+  },
+  {
+    "ID": 83,
+    "Real Name": "Lexus LX 570 Real Physics",
+    "In-Game Name": "Dundreary Landstalker",
+    "Category": "SUVs",
+    "Spawn Name": "landstalker",
+    "URL": "https://www.gta5-mods.com/vehicles/lexus-lx-570-real-physics"
+  },
+  {
+    "ID": 84,
+    "Real Name": "2016 Lexus RX 450h",
+    "In-Game Name": "Emperor Habanero",
+    "Category": "SUVs",
+    "Spawn Name": "habanero",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-lexus-rx-450h-add-on-replace-final"
+  },
+  {
+    "ID": 85,
+    "Real Name": "Nissan Pathfinder 2007",
+    "In-Game Name": "Fathom FQ 2",
+    "Category": "SUVs",
+    "Spawn Name": "fq2",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-pathfinder-2007"
+  },
+  {
+    "ID": 86,
+    "Real Name": "Mitsubishi Pajero 2007 LWB",
+    "In-Game Name": "Gallivanter Baller",
+    "Category": "SUVs",
+    "Spawn Name": "baller",
+    "URL": "https://www.gta5-mods.com/vehicles/mitsubishi-pajero-2007-lwb"
+  },
+  {
+    "ID": 87,
+    "Real Name": "Hyundai Tucson 2019",
+    "In-Game Name": "Obey Rocoto",
+    "Category": "SUVs",
+    "Spawn Name": "rocoto",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-tucson-2019-replace-1-1"
+  },
+  {
+    "ID": 88,
+    "Real Name": "2024 Kia Telluride SXP",
+    "In-Game Name": "Gallivanter Baller ST-D",
+    "Category": "SUVs",
+    "Spawn Name": "baller8",
+    "URL": "https://www.gta5-mods.com/vehicles/2024-kia-telluride-sxp-add-on-replace"
+  },
+  {
+    "ID": 89,
+    "Real Name": "Chevrolet Tahoe",
+    "In-Game Name": "Declasse Granger 3600LX",
+    "Category": "SUVs",
+    "Spawn Name": "granger2",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-tahoe-add-on-replace"
+  },
+  {
+    "ID": 90,
+    "Real Name": "2016 Chevrolet Suburban",
+    "In-Game Name": "Declasse Granger",
+    "Category": "SUVs",
+    "Spawn Name": "granger",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-chevrolet-suburban-add-on-replace"
+  },
+  {
+    "ID": 91,
+    "Real Name": "2023 Chevrolet Traverse RS",
+    "In-Game Name": "Bravado Gresley",
+    "Category": "SUVs",
+    "Spawn Name": "gresley",
+    "URL": "https://www.gta5-mods.com/vehicles/2023-chevrolet-traverse-rs-add-on"
+  },
+  {
+    "ID": 92,
+    "Real Name": "2014 Ford Explorer",
+    "In-Game Name": "Vapid Radius",
+    "Category": "SUVs",
+    "Spawn Name": "radius",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-ford-explorer"
+  },
+  {
+    "ID": 93,
+    "Real Name": "2018 Jeep Grand Cherokee Trackhawk",
+    "In-Game Name": "Canis Castigator",
+    "Category": "SUVs",
+    "Spawn Name": "castigator",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-jeep-grand-cherokee-trackhawk-series-iv-add-on"
+  },
+  {
+    "ID": 94,
+    "Real Name": "2013 Jeep Wrangler Unlimited F&F",
+    "In-Game Name": "Canis Mesa (Merryweather)",
+    "Category": "Off-Road",
+    "Spawn Name": "mesa3",
+    "URL": "https://www.gta5-mods.com/vehicles/2013-jeep-wrangler-unlimited-f-f-edition-replace"
+  },
+  {
+    "ID": 95,
+    "Real Name": "Jeep Wrangler Rubicon 392",
+    "In-Game Name": "Canis Terminus",
+    "Category": "Off-Road",
+    "Spawn Name": "terminus",
+    "URL": "https://www.gta5-mods.com/vehicles/jeep-wrangle-rubicon-392-add-on-tuning"
+  },
+  {
+    "ID": 96,
+    "Real Name": "2012 Jeep Wrangler Rubicon",
+    "In-Game Name": "Canis Mesa",
+    "Category": "SUVs",
+    "Spawn Name": "mesa",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-jeep-wrangler-rubicon-add-on-fivem-template-vehfuncs-lods"
+  },
+  {
+    "ID": 97,
+    "Real Name": "2018 Dodge Durango SRT",
+    "In-Game Name": "Albany Cavalcade",
+    "Category": "SUVs",
+    "Spawn Name": "cavalcade",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-dodge-durango-srt-1-0-beta"
+  },
+  {
+    "ID": 98,
+    "Real Name": "Mercedes-Benz G-Class 2019",
+    "In-Game Name": "Benefactor Dubsta",
+    "Category": "SUVs",
+    "Spawn Name": "dubsta",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-g-class-2019-add-on"
+  },
+  {
+    "ID": 99,
+    "Real Name": "Mansory Mercedes-Benz G-Class",
+    "In-Game Name": "Benefactor Dubsta (Modded)",
+    "Category": "SUVs",
+    "Spawn Name": "dubsta2",
+    "URL": "https://www.gta5-mods.com/vehicles/mansory-mercedes-benz-g-class"
+  },
+  {
+    "ID": 100,
+    "Real Name": "2020 Mercedes-Benz GLE 53 Coupe",
+    "In-Game Name": "Benefactor Streiter",
+    "Category": "Sports",
+    "Spawn Name": "streiter",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-mercedes-benz-gle-53-coupe-gx_lover"
+  },
+  {
+    "ID": 101,
+    "Real Name": "BMW X5 E53 2005",
+    "In-Game Name": "Übermacht Rebla GTS",
+    "Category": "SUVs",
+    "Spawn Name": "rebla",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-x5-e53-2005-sport-package"
+  },
+  {
+    "ID": 102,
+    "Real Name": "2019 BMW X6 M",
+    "In-Game Name": "Lampadati Novak",
+    "Category": "SUVs",
+    "Spawn Name": "novak",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-bmw-x6-m-add-on-replace"
+  },
+  {
+    "ID": 103,
+    "Real Name": "2018 Range Rover Velar",
+    "In-Game Name": "Gallivanter Baller ST",
+    "Category": "SUVs",
+    "Spawn Name": "baller7",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-range-rover-velar"
+  },
+  {
+    "ID": 104,
+    "Real Name": "Range Rover Vogue Startech",
+    "In-Game Name": "Gallivanter Baller LE",
+    "Category": "SUVs",
+    "Spawn Name": "baller3",
+    "URL": "https://www.gta5-mods.com/vehicles/range-rover-vogue-startech-add-on-tuning"
+  },
+  {
+    "ID": 105,
+    "Real Name": "2023 Land Rover Defender 110",
+    "In-Game Name": "Mammoth Squaddie",
+    "Category": "SUVs",
+    "Spawn Name": "squaddie",
+    "URL": "https://www.gta5-mods.com/vehicles/2023-land-rover-defender-110"
+  },
+  {
+    "ID": 106,
+    "Real Name": "Range Rover Vogue Mansory",
+    "In-Game Name": "Gallivanter Baller LE Armored",
+    "Category": "SUVs",
+    "Spawn Name": "baller4",
+    "URL": "https://www.gta5-mods.com/vehicles/range-rover-vogue-mansory-add-on-replace-39765287-d743-4d84-8806-87ca2c3102b6"
+  },
+  {
+    "ID": 107,
+    "Real Name": "2014 Range Rover Sport SVR",
+    "In-Game Name": "Gallivanter Baller II",
+    "Category": "SUVs",
+    "Spawn Name": "baller2",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-range-rover-sport-svr-5-0-v8-replace"
+  },
+  {
+    "ID": 108,
+    "Real Name": "Audi Q8 2020",
+    "In-Game Name": "Obey I-Wagen",
+    "Category": "SUVs",
+    "Spawn Name": "iwagen",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-q8-2020"
+  },
+  {
+    "ID": 109,
+    "Real Name": "Audi Q7 Police Unmarked",
+    "In-Game Name": "FIB Granger",
+    "Category": "Emergency",
+    "Spawn Name": "fbi2",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-q7-police-politie-unmarked-els-replace"
+  },
+  {
+    "ID": 110,
+    "Real Name": "Porsche Cayenne Turbo 2013",
+    "In-Game Name": "Pfister Astron",
+    "Category": "SUVs",
+    "Spawn Name": "astron",
+    "URL": "https://www.gta5-mods.com/vehicles/porsche-cayenne-turbo-2013-add-on-oiv-analog-digital-dials-v1-0"
+  },
+  {
+    "ID": 111,
+    "Real Name": "2025 Changan Motors Lumin",
+    "In-Game Name": "Benefactor Panto",
+    "Category": "Compacts",
+    "Spawn Name": "panto",
+    "URL": "https://www.gta5-mods.com/vehicles/2025-changan-motors-lumin"
+  },
+  {
+    "ID": 112,
+    "Real Name": "2022 Changan UNI-T",
+    "In-Game Name": "Pegassi Toros",
+    "Category": "SUVs",
+    "Spawn Name": "toros",
+    "URL": "https://www.gta5-mods.com/vehicles/2022-changan-uni-t"
+  },
+  {
+    "ID": 113,
+    "Real Name": "Kia Carnival 2023",
+    "In-Game Name": "Vapid Minivan",
+    "Category": "Vans",
+    "Spawn Name": "minivan",
+    "URL": "https://www.gta5-mods.com/vehicles/kia-carnival-2023-replace"
+  },
+  {
+    "ID": 114,
+    "Real Name": "2017 Toyota Sienna XLE Premium",
+    "In-Game Name": "Vapid Minivan Custom",
+    "Category": "Vans",
+    "Spawn Name": "minivan2",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-toyota-sienna-xle-premium-1-0-replace-add-on"
+  },
+  {
+    "ID": 115,
+    "Real Name": "2018 Honda Odyssey Elite",
+    "In-Game Name": "BF Surfer",
+    "Category": "Vans",
+    "Spawn Name": "surfer",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-honda-odyssey-elite-replace"
+  },
+  {
+    "ID": 116,
+    "Real Name": "Dodge Grand Caravan SXT 2008",
+    "In-Game Name": "Declasse Moonbeam",
+    "Category": "Muscle",
+    "Spawn Name": "moonbeam",
+    "URL": "https://www.gta5-mods.com/vehicles/dodge-grand-caravan-sxt-2008"
+  },
+  {
+    "ID": 117,
+    "Real Name": "Dodge Grand Caravan Taxi",
+    "In-Game Name": "Vapid Taxi",
+    "Category": "Service",
+    "Spawn Name": "taxi",
+    "URL": "https://www.gta5-mods.com/vehicles/dodge-grand-caravan-taxi-2008-e07ccb2e-6a6d-46d8-9c06-55d41983ad5a"
+  },
+  {
+    "ID": 118,
+    "Real Name": "2017 Chrysler Pacifica Limited",
+    "In-Game Name": "Bravado Youga Classic",
+    "Category": "Vans",
+    "Spawn Name": "youga2",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-chrysler-pacifica-limited"
+  },
+  {
+    "ID": 119,
+    "Real Name": "2016 Chevrolet Express 3500",
+    "In-Game Name": "Declasse Burrito",
+    "Category": "Vans",
+    "Spawn Name": "burrito3",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-chevrolet-express-3500"
+  },
+  {
+    "ID": 120,
+    "Real Name": "GMC Savana 2004 Box Truck",
+    "In-Game Name": "Brute Boxville",
+    "Category": "Vans",
+    "Spawn Name": "boxville2",
+    "URL": "https://www.gta5-mods.com/vehicles/gmc-savana-2004-box-truck-replace-unlocked"
+  },
+  {
+    "ID": 121,
+    "Real Name": "Mercedes-Benz Sprinter",
+    "In-Game Name": "Vapid Speedo",
+    "Category": "Vans",
+    "Spawn Name": "speedo",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-sprinter-version-1-0"
+  },
+  {
+    "ID": 122,
+    "Real Name": "Mercedes-Benz V-Class 250",
+    "In-Game Name": "Vapid Speedo Express",
+    "Category": "Vans",
+    "Spawn Name": "speedo4",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-v-class-250-bleuthec-2015-faysal"
+  },
+  {
+    "ID": 123,
+    "Real Name": "Volkswagen Transporter T6",
+    "In-Game Name": "Bravado Rumpo",
+    "Category": "Vans",
+    "Spawn Name": "rumpo",
+    "URL": "https://www.gta5-mods.com/vehicles/volkswagen-transporter-t6-unlocked"
+  },
+  {
+    "ID": 124,
+    "Real Name": "Peugeot Boxer",
+    "In-Game Name": "Brute Pony",
+    "Category": "Vans",
+    "Spawn Name": "pony",
+    "URL": "https://www.gta5-mods.com/vehicles/peugeot-boxer-replace"
+  },
+  {
+    "ID": 125,
+    "Real Name": "2012 Toyota FJ Cruiser",
+    "In-Game Name": "Canis Seminole",
+    "Category": "SUVs",
+    "Spawn Name": "seminole",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-toyota-fj-cruiser"
+  },
+  {
+    "ID": 126,
+    "Real Name": "1980 Ford Bronco",
+    "In-Game Name": "Vapid Riata",
+    "Category": "Off-Road",
+    "Spawn Name": "riata",
+    "URL": "https://www.gta5-mods.com/vehicles/1980-ford-bronco"
+  },
+  {
+    "ID": 127,
+    "Real Name": "Maruti Suzuki Jimny 5-Door",
+    "In-Game Name": "Canis Seminole Frontier",
+    "Category": "SUVs",
+    "Spawn Name": "seminole2",
+    "URL": "https://www.gta5-mods.com/vehicles/maruti-suzuki-jimny-5-door"
+  },
+  {
+    "ID": 128,
+    "Real Name": "Shield Lexus GX Addon",
+    "In-Game Name": "HVY Nightshark",
+    "Category": "Off-Road",
+    "Spawn Name": "nightshark",
+    "URL": "https://www.gta5-mods.com/vehicles/shield-lexus-gx-addon"
+  },
+  {
+    "ID": 129,
+    "Real Name": "2025 Ford F-150 Raptor R",
+    "In-Game Name": "Vapid Caracara 4x4",
+    "Category": "Off-Road",
+    "Spawn Name": "caracara2",
+    "URL": "https://www.gta5-mods.com/vehicles/2025-ford-f-150-raptor-r-addon-tuning"
+  },
+  {
+    "ID": 130,
+    "Real Name": "Ford F150 Raptor Pre Runner",
+    "In-Game Name": "Vapid Sandking SWB",
+    "Category": "Off-Road",
+    "Spawn Name": "sandking",
+    "URL": "https://libertycity.net/files/gta-5/223812-ford-f150-raptor-pre-runner.html"
+  },
+  {
+    "ID": 131,
+    "Real Name": "GMC Sierra 1500 Crew Cab 2017",
+    "In-Game Name": "Declasse Yosemite Rancher",
+    "Category": "Off-Road",
+    "Spawn Name": "yosemite2",
+    "URL": "https://www.gta5-mods.com/vehicles/gmc-sierra-1500-crew-cab-all-terrain-x-2017-add-on"
+  },
+  {
+    "ID": 132,
+    "Real Name": "2017 Chevrolet Silverado LTZ",
+    "In-Game Name": "Declasse Yosemite",
+    "Category": "Muscle",
+    "Spawn Name": "yosemite",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-chevrolet-silverado-ltz-1500-add-on-replace"
+  },
+  {
+    "ID": 133,
+    "Real Name": "2020 Jeep Gladiator",
+    "In-Game Name": "Canis Kamacho",
+    "Category": "Off-Road",
+    "Spawn Name": "kamacho",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-jeep-gladiator-add-on-template-tuning-lods"
+  },
+  {
+    "ID": 134,
+    "Real Name": "Toyota Hilux SW4 / Fortuner 2017",
+    "In-Game Name": "Karin Rebel (Clean)",
+    "Category": "Off-Road",
+    "Spawn Name": "rebel2",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-hilux-sw4-2017-fortuner-2017"
+  },
+  {
+    "ID": 135,
+    "Real Name": "Toyota Hilux Revo 2017",
+    "In-Game Name": "Karin Everon",
+    "Category": "Off-Road",
+    "Spawn Name": "everon",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-hilux-revo-2017-v7"
+  },
+  {
+    "ID": 136,
+    "Real Name": "Toyota Hilux Vigo 2007",
+    "In-Game Name": "Karin Rebel (Rusty)",
+    "Category": "Off-Road",
+    "Spawn Name": "rebel",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-hilux-vigo-2007-add-on-replace-template-sound-rhd-landondc"
+  },
+  {
+    "ID": 137,
+    "Real Name": "All New D-Max Thailand Beta",
+    "In-Game Name": "Karin Boor",
+    "Category": "Off-Road",
+    "Spawn Name": "boor",
+    "URL": "https://www.gta5-mods.com/vehicles/all-new-d-max-thailand-beta"
+  },
+  {
+    "ID": 138,
+    "Real Name": "Mitsubishi L200 Triton 2019",
+    "In-Game Name": "Bravado Bison",
+    "Category": "Vans",
+    "Spawn Name": "bison",
+    "URL": "https://www.gta5-mods.com/vehicles/mitsubishi-l200-triton-2019"
+  },
+  {
+    "ID": 139,
+    "Real Name": "Pierce Arrow XT",
+    "In-Game Name": "Fire Truck",
+    "Category": "Emergency",
+    "Spawn Name": "firetruk",
+    "URL": "https://www.gta5-mods.com/vehicles/els-pierce-arrow-xt-fire-rescue-engine-pumper-with-lighttower"
+  },
+  {
+    "ID": 140,
+    "Real Name": "Volvo FH Globetrotter 2021",
+    "In-Game Name": "JoBuilt Phantom",
+    "Category": "Commercial",
+    "Spawn Name": "phantom",
+    "URL": "https://www.gta5-mods.com/vehicles/volvo-fh-globetrotter-2021-add-on-trailer"
+  },
+  {
+    "ID": 141,
+    "Real Name": "Volvo FH 500 Persian",
+    "In-Game Name": "JoBuilt Phantom Custom",
+    "Category": "Commercial",
+    "Spawn Name": "phantom3",
+    "URL": "https://www.gta5-mods.com/vehicles/volvo-fh-500-persian"
+  },
+  {
+    "ID": 142,
+    "Real Name": "MAN TGX V8 Euroline",
+    "In-Game Name": "MTL Hauler",
+    "Category": "Commercial",
+    "Spawn Name": "hauler",
+    "URL": "https://www.gta5-mods.com/vehicles/man-tgx-v8-euroline"
+  },
+  {
+    "ID": 143,
+    "Real Name": "Hino Ranger 500",
+    "In-Game Name": "MTL Pounder",
+    "Category": "Commercial",
+    "Spawn Name": "pounder",
+    "URL": "https://www.gta5-mods.com/vehicles/hino-ranger-500-add-on-template-tuning"
+  },
+  {
+    "ID": 144,
+    "Real Name": "Mitsubishi Fuso",
+    "In-Game Name": "Vapid Benson",
+    "Category": "Commercial",
+    "Spawn Name": "benson",
+    "URL": "https://www.gta5-mods.com/vehicles/mitsubishi-fuso"
+  },
+  {
+    "ID": 145,
+    "Real Name": "CAT 994F Caterpillar",
+    "In-Game Name": "HVY Dozer",
+    "Category": "Industrial",
+    "Spawn Name": "dozer",
+    "URL": "https://www.gta5-mods.com/vehicles/cat-994f-caterpillar"
+  },
+  {
+    "ID": 146,
+    "Real Name": "CAT 797 Caterpillar",
+    "In-Game Name": "HVY Dump",
+    "Category": "Industrial",
+    "Spawn Name": "dump",
+    "URL": "https://www.gta5-mods.com/vehicles/cat-797-mod-caterpillar-797"
+  },
+  {
+    "ID": 147,
+    "Real Name": "Piaggio Ape 50",
+    "In-Game Name": "Pegassi Faggio",
+    "Category": "Motorcycles",
+    "Spawn Name": "faggio",
+    "URL": "https://www.gta5-mods.com/vehicles/piaggio-ape-50-add-on"
+  },
+  {
+    "ID": 148,
+    "Real Name": "BYD F3 China",
+    "In-Game Name": "Vulcar Ingot",
+    "Category": "Sedans",
+    "Spawn Name": "ingot",
+    "URL": "https://www.gta5-mods.com/vehicles/byd-f3-china-replace"
+  },
+  {
+    "ID": 149,
+    "Real Name": "LAPD 2010 Ford Crown Victoria",
+    "In-Game Name": "Police Cruiser",
+    "Category": "Emergency",
+    "Spawn Name": "police",
+    "URL": "https://www.gta5-mods.com/vehicles/lapd-2010-ford-crown-victoria-police-interceptor"
+  },
+  {
+    "ID": 150,
+    "Real Name": "2020 Dodge Durango Los Santos Sheriff",
+    "In-Game Name": "Sheriff SUV",
+    "Category": "Emergency",
+    "Spawn Name": "sheriff2",
+    "URL": "https://libertycity.net/file/220810"
+  },
+  {
+    "ID": 151,
+    "Real Name": "BJ40 Traverser",
+    "In-Game Name": "Canis Freecrawler",
+    "Category": "Off-Road",
+    "Spawn Name": "freecrawler",
+    "URL": "https://www.gta5-mods.com/vehicles/bj40-traverser-add-on"
+  },
+  {
+    "ID": 152,
+    "Real Name": "Mercedes-Benz Sprinter",
+    "In-Game Name": "Ambulance",
+    "Category": "Emergency",
+    "Spawn Name": "ambulance",
+    "URL": "https://libertycity.net/files/gta-5/129094-mercedes-benz-sprinter-turkish-ambulance.html"
+  },
+  {
+    "ID": 153,
+    "Real Name": "Renault Master L2H2 2019",
+    "In-Game Name": "Humane Labs Boxville",
+    "Category": "Vans",
+    "Spawn Name": "boxville3",
+    "URL": "https://libertycity.net/files/gta-5/133727-renault-master-l2h2-2019-add-on-replace-unlocked-1.2.html"
+  },
+  {
+    "ID": 154,
+    "Real Name": "2015 Chevrolet Tahoe Lifeguard",
+    "In-Game Name": "Lifeguard",
+    "Category": "Emergency",
+    "Spawn Name": "lguard",
+    "URL": "https://libertycity.net/files/gta-5/101435-2015-chevrolet-tahoe-lifeguard-2.0.html"
+  },
+  {
+    "ID": 155,
+    "Real Name": "Tahoe Z71",
+    "In-Game Name": "Park Ranger",
+    "Category": "Emergency",
+    "Spawn Name": "pranger",
+    "URL": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/34978-els-park-rangers/"
+  },
+  {
+    "ID": 156,
+    "Real Name": "Nissan Z Nismo 2024",
+    "In-Game Name": "Karin Sultan RS",
+    "Category": "Super",
+    "Spawn Name": "sultanrs",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-z-nismo-2024-add-on-replace-150-tuning-fivem-template"
+  },
+  {
+    "ID": 157,
+    "Real Name": "Lore Friendly Lenco Bearcat: Brute Centurion",
+    "In-Game Name": "Police Riot",
+    "Category": "Emergency",
+    "Spawn Name": "riot",
+    "URL": "https://www.gta5-mods.com/de/vehicles/lore-bearcat"
+  },
+  {
+    "ID": 158,
+    "Real Name": "Renault Midlum Fire Truck",
+    "In-Game Name": "Brute Water Truck",
+    "Category": "Commercial",
+    "Spawn Name": "water",
+    "URL": "https://www.gta5-mods.com/vehicles/renault-midlum-300-fourgon-pompe-tonne-sapeurs-pompiers-replace-els"
+  },
+  {
+    "ID": 159,
+    "Real Name": "BPSP Prison Bus",
+    "In-Game Name": "Prison Bus",
+    "Category": "Service",
+    "Spawn Name": "pbus",
+    "URL": "https://www.gta5-mods.com/vehicles/bpsp-prision-bus"
+  },
+  {
+    "ID": 160,
+    "Real Name": "Mercedes-Benz Actros (MP2) Gray Suit",
+    "In-Game Name": "Maibatsu Mule",
+    "Category": "Commercial",
+    "Spawn Name": "mule",
+    "URL": "https://www.gtaall.com/gta-5/cars/228503-mercedes-benz-actros-mp2-gray-suit.html#google_vignette"
+  },
+  {
+    "ID": 161,
+    "Real Name": "Shaanxi SX2150 – Logisticka podrska i transport (Vojska Srbije) | Logistics Support and Transport (Serbian Army)",
+    "In-Game Name": "HVY Barracks",
+    "Category": "Military",
+    "Spawn Name": "barracks",
+    "URL": "https://libertycity.net/file/236073"
+  },
+  {
+    "ID": 162,
+    "Real Name": "MAN HX81 SLT Mammut",
+    "In-Game Name": "Kamaz 54112M: Vojska Srbije",
+    "Category": "Military",
+    "Spawn Name": "barracks2",
+    "URL": "https://libertycity.net/file/203813"
+  },
+  {
+    "ID": 163,
+    "Real Name": "T-62",
+    "In-Game Name": "Rhino Tank",
+    "Category": "Military",
+    "Spawn Name": "rhino",
+    "URL": "https://libertycity.net/file/104271"
+  },
+  {
+    "ID": 164,
+    "Real Name": "M1A2 SEP V2 Abrams",
+    "In-Game Name": "TM-02 Khanjali",
+    "Category": "Military",
+    "Spawn Name": "khanjali",
+    "URL": "https://www.gta5-mods.com/vehicles/m1a2-sep-v2-abrams-add-on"
+  },
+  {
+    "ID": 165,
+    "Real Name": "LAV-25 IFV",
+    "In-Game Name": "HVY APC",
+    "Category": "Military",
+    "Spawn Name": "apc",
+    "URL": "https://www.gta5-mods.com/vehicles/lav-25-ifv-add-on"
+  },
+  {
+    "ID": 166,
+    "Real Name": "GAZ-66 Light Truck with ZU-23",
+    "In-Game Name": "Bravado Half-track",
+    "Category": "Military",
+    "Spawn Name": "halftrack",
+    "URL": "https://www.gta5-mods.com/fr/vehicles/gaz-66-light-truck-with-zu-23-add-on-e8a94de7-3692-407f-a543-6a708f044f53"
+  },
+  {
+    "ID": 167,
+    "Real Name": "Wiesel AWC",
+    "In-Game Name": "HVY Scarab",
+    "Category": "Military",
+    "Spawn Name": "scarab",
+    "URL": "https://www.gta5-mods.com/vehicles/wiesel-awc-german-bundeswehr-2in1-add-on"
+  },
+  {
+    "ID": 168,
+    "Real Name": "Pantsir-S1 Anti Air Truck",
+    "In-Game Name": "HVY Chernobog",
+    "Category": "Military",
+    "Spawn Name": "chernobog",
+    "URL": "https://libertycity.net/file/192586"
+  },
+  {
+    "ID": 169,
+    "Real Name": "Airbus A380-800",
+    "In-Game Name": "Commercial Jet",
+    "Category": "Planes",
+    "Spawn Name": "jet",
+    "URL": "https://www.gtaall.com/gta-5/planes/71941-airbus-a380-800.html"
+  },
+  {
+    "ID": 170,
+    "Real Name": "C-5M Super Galaxy",
+    "In-Game Name": "Cargo Plane",
+    "Category": "Planes",
+    "Spawn Name": "cargoplane",
+    "URL": "https://libertycity.net/file/96487"
+  },
+  {
+    "ID": 171,
+    "Real Name": "F-16 C Block 52",
+    "In-Game Name": "P-996 Lazer",
+    "Category": "Planes",
+    "Spawn Name": "lazer",
+    "URL": "https://www.gta5-mods.com/vehicles/f-16-c-block-52"
+  },
+  {
+    "ID": 172,
+    "Real Name": "F-22 Raptor",
+    "In-Game Name": "Western Besra",
+    "Category": "Planes",
+    "Spawn Name": "besra",
+    "URL": "https://www.gta5-mods.com/vehicles/f-22-raptor"
+  },
+  {
+    "ID": 173,
+    "Real Name": "C-130J-30 Super Hercules",
+    "In-Game Name": "Titan",
+    "Category": "Planes",
+    "Spawn Name": "titan",
+    "URL": "https://www.gta5-mods.com/mk/vehicles/c-130j-30-super-hercules-usa-germany-canada-add-on"
+  },
+  {
+    "ID": 174,
+    "Real Name": "B-29A Superfortress",
+    "In-Game Name": "RM-10 Bombushka",
+    "Category": "Planes",
+    "Spawn Name": "bombushka",
+    "URL": "https://libertycity.net/files/gta-5/104140-b-29a-superfortress-hiroshima-and-nagasaki-bomber-add-on.html"
+  },
+  {
+    "ID": 175,
+    "Real Name": "Mi-24P Hind",
+    "In-Game Name": "Savage",
+    "Category": "Helicopters",
+    "Spawn Name": "savage",
+    "URL": "https://www.gta5-mods.com/vehicles/mi-24p-hind"
+  },
+  {
+    "ID": 176,
+    "Real Name": "Sikorsky CH-53 | MH-53",
+    "In-Game Name": "Cargobob",
+    "Category": "Helicopters",
+    "Spawn Name": "cargobob",
+    "URL": "https://www.gta5-mods.com/vehicles/sikorsky-ch-53-mh-53-add-on-tuning"
+  },
+  {
+    "ID": 177,
+    "Real Name": "AS-350 Ecureuil",
+    "In-Game Name": "Police MaverickAS-350 Ecureuil",
+    "Category": "Helicopters",
+    "Spawn Name": "polmav",
+    "URL": "https://www.gta5-mods.com/vehicles/as-350-ecureuil"
+  },
+  {
+    "ID": 178,
+    "Real Name": "Augusta Westland AW109 VIP",
+    "In-Game Name": "Buckingham Swift",
+    "Category": "Helicopters",
+    "Spawn Name": "swift",
+    "URL": "https://www.gta5-mods.com/vehicles/augusta-westland-aw109-vip-add-on-vehfuncs-v"
+  },
+  {
+    "ID": 179,
+    "Real Name": "Bell-407",
+    "In-Game Name": "Maverick",
+    "Category": "Helicopters",
+    "Spawn Name": "maverick",
+    "URL": "https://www.gta5-mods.com/vehicles/bell407"
+  },
+  {
+    "ID": 180,
+    "Real Name": "AH-64D Longbow Apache",
+    "In-Game Name": "FH-1 Hunter",
+    "Category": "Helicopters",
+    "Spawn Name": "hunter",
+    "URL": "https://www.gta5-mods.com/vehicles/ah-64d-longbow-apache"
+  },
+  {
+    "ID": 181,
+    "Real Name": "Bell UH-1D Huey Bundeswehr",
+    "In-Game Name": "Valkyrie",
+    "Category": "Helicopters",
+    "Spawn Name": "valkyrie",
+    "URL": "https://www.gtaall.com/gta-5/helicopters/71689-bell-uh-1d-huey-bundeswehr.html"
+  },
+  {
+    "ID": 182,
+    "Real Name": "GMC Hummer EV SUV",
+    "In-Game Name": "Patriot Mil-Spec",
+    "Category": "Off-Road",
+    "Spawn Name": "patriot3",
+    "URL": "https://libertycity.net/files/gta-5/196246-gmc-hummer-ev-suv.html"
+  },
+  {
+    "ID": 183,
+    "Real Name": "2020 Dodge Charger Hellcat Police",
+    "In-Game Name": "Police Buffalo",
+    "Category": "Emergency",
+    "Spawn Name": "police2",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-dodge-charger-srt-hellcat-crazy-police-add-on-extras-vehfuncs-v"
+  },
+  {
+    "ID": 184,
+    "Real Name": "Toyota Crown 184 Shahena",
+    "In-Game Name": "Albany Primo Custom",
+    "Category": "Sedans",
+    "Spawn Name": "primo2",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-crown-184-shahena"
+  },
+  {
+    "ID": 185,
+    "Real Name": "Toyota Crown 2002",
+    "In-Game Name": "Albany Emperor",
+    "Category": "Sedans",
+    "Spawn Name": "emperor",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-crown-2002"
+  },
+  {
+    "ID": 186,
+    "Real Name": "Ferrari SF90 Stradale 2020",
+    "In-Game Name": "Ocelot Virtue",
+    "Category": "Super",
+    "Spawn Name": "virtue",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-sf90-stradale-2020-add-on"
+  },
+  {
+    "ID": 187,
+    "Real Name": "2022 Kia K5 GT",
+    "In-Game Name": "2012 Mercedes-Benz C63 AMG Coupe Black Series",
+    "Category": "Sports",
+    "Spawn Name": "schwarzer",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-mercedes-benz-c63-amg-coupe-black-series-add-on-tuning-lods-extras-template"
+  },
+  {
+    "ID": 188,
+    "Real Name": "Nissan Patrol Platinum 2014 off road",
+    "In-Game Name": "Mammoth Patriot",
+    "Category": "SUVs",
+    "Spawn Name": "patriot",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-patrol-platinum-2014-off-road-replace"
+  },
+  {
+    "ID": 189,
+    "Real Name": "Cadillac Escalade Limosine",
+    "In-Game Name": "Patriot Stretch",
+    "Category": "SUVs",
+    "Spawn Name": "patriot2",
+    "URL": "https://libertycity.net/file/229369"
+  },
+  {
+    "ID": 190,
+    "Real Name": "Kia Optima",
+    "In-Game Name": "Ocelot Jackal",
+    "Category": "Coupes",
+    "Spawn Name": "jackal",
+    "URL": "https://www.gta5-mods.com/vehicles/kia-optima"
+  },
+  {
+    "ID": 191,
+    "Real Name": "Volkswagen Beetle Kahakai Edition 1967",
+    "In-Game Name": "BF Weevil",
+    "Category": "Compacts",
+    "Spawn Name": "weevil",
+    "URL": "https://www.gta5-mods.com/vehicles/volkswagen-beetle-kahakai-edition-1967-add-on"
+  },
+  {
+    "ID": 192,
+    "Real Name": "Mercedes Benz Atego",
+    "In-Game Name": "Tipper",
+    "Category": "Industrial",
+    "Spawn Name": "tiptruck",
+    "URL": "https://libertycity.net/file/220090"
+  },
+  {
+    "ID": 193,
+    "Real Name": "Hyundai Sonata 2018",
+    "In-Game Name": "Cheval Surge",
+    "Category": "Sedans",
+    "Spawn Name": "surge",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-sonata-2018-replace-hq-abo3adl"
+  },
+  {
+    "ID": 194,
+    "Real Name": "Porsche Taycan Turbo S",
+    "In-Game Name": "Pfister Neon",
+    "Category": "Sports",
+    "Spawn Name": "neon",
+    "URL": "https://libertycity.net/file/197573"
+  },
+  {
+    "ID": 195,
+    "Real Name": "Toyota Land Cruiser VXR Grand Touring",
+    "In-Game Name": "Enus Cognoscenti Armored",
+    "Category": "Sedans",
+    "Spawn Name": "cognoscenti2",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-land-cruiser-gxr-200-2019-add-on_locked"
+  },
+  {
+    "ID": 196,
+    "Real Name": "Kia Pride / Saipa 132",
+    "In-Game Name": "Dundreary Regina",
+    "Category": "Sedans",
+    "Spawn Name": "regina",
+    "URL": "https://www.gta5-mods.com/vehicles/kia-pride-saipa-132"
+  },
+  {
+    "ID": 197,
+    "Real Name": "Peugeot 405",
+    "In-Game Name": "Benefactor Glendale Custom",
+    "Category": "Sedans",
+    "Spawn Name": "glendale2",
+    "URL": "https://www.gta5-mods.com/vehicles/peugeot-405-pe-erfan-mahdavi"
+  },
+  {
+    "ID": 198,
+    "Real Name": "BMW M5 E39",
+    "In-Game Name": "Übermacht Oracle",
+    "Category": "Coupes",
+    "Spawn Name": "oracle",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-m5-e39"
+  },
+  {
+    "ID": 199,
+    "Real Name": "BMW 750i E38",
+    "In-Game Name": "Übermacht Oracle XS",
+    "Category": "Coupes",
+    "Spawn Name": "oracle2",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-750i-e38-add-on-replace"
+  },
+  {
+    "ID": 200,
+    "Real Name": "Toyota Corolla 2010 XEi",
+    "In-Game Name": "Karin Dilettante",
+    "Category": "Compacts",
+    "Spawn Name": "dilettante",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-corolla-2010-xei"
+  },
+  {
+    "ID": 201,
+    "Real Name": "Unmarked Toyota Corolla 2020",
+    "In-Game Name": "Unmarked Cruiser",
+    "Category": "Emergency",
+    "Spawn Name": "police4",
+    "URL": "https://www.gta5-mods.com/vehicles/unmarked-toyota-corolla-2020-add-on-replace-fivem-els-template-israeli-police"
+  },
+  {
+    "ID": 202,
+    "Real Name": "Nissan Sunny 2011",
+    "In-Game Name": "Zirconium Stratum",
+    "Category": "Sedans",
+    "Spawn Name": "stratum",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-sunny-2011"
+  },
+  {
+    "ID": 203,
+    "Real Name": "Nissan Sunny 2018-2020",
+    "In-Game Name": "RUNE Cheburek",
+    "Category": "Sports Classic",
+    "Spawn Name": "cheburek",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-sunny-2018-2020-classic-e3b77c93-8a0a-4a85-a29d-3344854d6f97"
+  },
+  {
+    "ID": 204,
+    "Real Name": "Toyota Camry XSE 2018",
+    "In-Game Name": "Hijak Khamelion",
+    "Category": "Sports",
+    "Spawn Name": "khamelion",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-camry-xse-2018-replce-add-on"
+  },
+  {
+    "ID": 205,
+    "Real Name": "Toyota Camry V40 2008",
+    "In-Game Name": "Karin Kuruma Armored",
+    "Category": "Sports",
+    "Spawn Name": "kuruma2",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-camry-v40-2008-add-on-tunable-replace"
+  },
+  {
+    "ID": 206,
+    "Real Name": "2016 Dodge Charger SXT",
+    "In-Game Name": "Bravado Buffalo S",
+    "Category": "Sports",
+    "Spawn Name": "buffalo2",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-dodge-charger-sxt-r-t-srt-392-hellcat-add-on-replace-hq"
+  },
+  {
+    "ID": 207,
+    "Real Name": "2013 Hyundai Accent",
+    "In-Game Name": "Dewbauchee Exemplar",
+    "Category": "Coupes",
+    "Spawn Name": "exemplar",
+    "URL": "https://www.gta5-mods.com/vehicles/2013-hyundai-accent"
+  },
+  {
+    "ID": 208,
+    "Real Name": "2016-2017 Ford Mondeo",
+    "In-Game Name": "Lampadati Felon",
+    "Category": "Coupes",
+    "Spawn Name": "felon",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-2017-ford-mondeo-saloon"
+  },
+  {
+    "ID": 209,
+    "Real Name": "2018 Chevrolet Malibu 2.0T",
+    "In-Game Name": "Lampadati Felon GT",
+    "Category": "Coupes",
+    "Spawn Name": "felon2",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-chevrolet-malibu-2-0t-premier-1-0"
+  },
+  {
+    "ID": 210,
+    "Real Name": "Saipa Pride 131",
+    "In-Game Name": "Vulcar Warrener",
+    "Category": "Sedans",
+    "Spawn Name": "warrener",
+    "URL": "https://www.gta5-mods.com/vehicles/saipa-pride-131"
+  },
+  {
+    "ID": 211,
+    "Real Name": "Saipa Tiba",
+    "In-Game Name": "Vulcar Warrener HKR",
+    "Category": "Sedans",
+    "Spawn Name": "warrener2",
+    "URL": "https://www.gta5-mods.com/vehicles/saipa-tiba"
+  },
+  {
+    "ID": 212,
+    "Real Name": "IKCO Samand LX",
+    "In-Game Name": "Karin Futo",
+    "Category": "Sports",
+    "Spawn Name": "futo",
+    "URL": "https://www.gta5-mods.com/vehicles/ikco-samand-lx-replace-hq"
+  },
+  {
+    "ID": 213,
+    "Real Name": "2016 Land Cruiser VXR",
+    "In-Game Name": "Albany Cavalcade II",
+    "Category": "SUVs",
+    "Spawn Name": "cavalcade2",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-land-cruiser-vxr"
+  },
+  {
+    "ID": 214,
+    "Real Name": "Lexus LX570 2016",
+    "In-Game Name": "Benefactor XLS",
+    "Category": "SUVs",
+    "Spawn Name": "xls",
+    "URL": "https://www.gta5-mods.com/vehicles/lexus-lx570-2016-replace"
+  },
+  {
+    "ID": 215,
+    "Real Name": "2015 GMC Yukon Denali",
+    "In-Game Name": "Benefactor XLS Armored",
+    "Category": "SUVs",
+    "Spawn Name": "xls2",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-gmc-yukon-denali"
+  },
+  {
+    "ID": 216,
+    "Real Name": "Nissan Patrol Super Safari Y61",
+    "In-Game Name": "Annis Hellion",
+    "Category": "Off-Road",
+    "Spawn Name": "hellion",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-patrol-super-safari-vtc-y61-4800-2016-4-door-add-on-replace-livery-extras-dirt-template"
+  },
+  {
+    "ID": 217,
+    "Real Name": "Rollse-Royce Ghost",
+    "In-Game Name": "Enus Jubilee",
+    "Category": "SUVs",
+    "Spawn Name": "jubilee",
+    "URL": "https://www.gta5-mods.com/vehicles/rolls-royce-cullinan-black-badge-add-on-replace-fivem-lods"
+  },
+  {
+    "ID": 218,
+    "Real Name": "Rollse-Royce Ghost",
+    "In-Game Name": "Enus Super Diamond",
+    "Category": "Sedans",
+    "Spawn Name": "superd",
+    "URL": "https://www.gta5-mods.com/vehicles/rolls-royce-ghost-add-on"
+  },
+  {
+    "ID": 219,
+    "Real Name": "2019 Mercedes-Benz S650 Maybach",
+    "In-Game Name": "Enus Cognoscenti 55 Armored",
+    "Category": "Sedans",
+    "Spawn Name": "cognoscenti552",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-mercedes-benz-s650-maybach-add-on-replace-fivem"
+  },
+  {
+    "ID": 220,
+    "Real Name": "2019 Mercedes-AMG G63",
+    "In-Game Name": "Enus Huntley S",
+    "Category": "SUVs",
+    "Spawn Name": "huntley",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-mercedes-amg-g63-add-on-1-0"
+  },
+  {
+    "ID": 221,
+    "Real Name": "Toyota Commuter",
+    "In-Game Name": "Brute Tourbus",
+    "Category": "Service",
+    "Spawn Name": "tourbus",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-commuter-replace"
+  },
+  {
+    "ID": 222,
+    "Real Name": "Toyota Coaster",
+    "In-Game Name": "Brute Rental Shuttle",
+    "Category": "Service",
+    "Spawn Name": "shuttle",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-coaster"
+  },
+  {
+    "ID": 223,
+    "Real Name": "National Express Volvo B9R Coach",
+    "In-Game Name": "Dashound",
+    "Category": "Service",
+    "Spawn Name": "coach",
+    "URL": "https://www.gta5-mods.com/vehicles/national-express-salvador-caetano-levante-volvo-b9r-coach"
+  },
+  {
+    "ID": 224,
+    "Real Name": "T-55A / T-55AM-1",
+    "In-Game Name": "RUNE Zhaba",
+    "Category": "Off-Road",
+    "Spawn Name": "zhaba",
+    "URL": "https://www.gta5-mods.com/vehicles/t-55a-t-55am-1-add-on-tuning"
+  },
+  {
+    "ID": 225,
+    "Real Name": "Chevrolet Cheyenne Armored",
+    "In-Game Name": "HVY Insurgent",
+    "Category": "Off-Road",
+    "Spawn Name": "insurgent",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-cheyenne-2017-armored-sedena-add-on-fivem"
+  },
+  {
+    "ID": 226,
+    "Real Name": "Humvee ISOF",
+    "In-Game Name": "HVY Insurgent Pick-Up",
+    "Category": "Off-Road",
+    "Spawn Name": "insurgent2",
+    "URL": "https://www.gta5-mods.com/vehicles/humvee-isof-add-on"
+  },
+  {
+    "ID": 227,
+    "Real Name": "Honda CR-X Del Sol 1997",
+    "In-Game Name": "Blista Compact",
+    "Category": "Sports",
+    "Spawn Name": "blista2",
+    "URL": "https://www.gta5-mods.com/vehicles/honda-cr-x-del-sol-1997-add-on-tuning-lods-liveries"
+  },
+  {
+    "ID": 228,
+    "Real Name": "Abarth 500 Esseesse",
+    "In-Game Name": "Grotti Brioso 300",
+    "Category": "Compacts",
+    "Spawn Name": "brioso",
+    "URL": "https://www.gta5-mods.com/vehicles/abarth-500-esseesse-add-on-unlock"
+  },
+  {
+    "ID": 229,
+    "Real Name": "Fiat Abarth 595SS",
+    "In-Game Name": "Grotti Brioso 300 Widebody",
+    "Category": "Compacts",
+    "Spawn Name": "brioso3",
+    "URL": "https://www.gta5-mods.com/vehicles/fiat-abarth-595ss-racing-2in1-add-on-replace-tuning-livery"
+  },
+  {
+    "ID": 230,
+    "Real Name": "2009 Mini JCW Convertible",
+    "In-Game Name": "Weeny Issi",
+    "Category": "Compacts",
+    "Spawn Name": "issi",
+    "URL": "https://www.gta5-mods.com/vehicles/2009-mini-john-cooper-works-convertible-vehfuncs-v-custom-animated-roof-add-on"
+  },
+  {
+    "ID": 231,
+    "Real Name": "Austin Mini Cooper S",
+    "In-Game Name": "Weeny Issi Classic",
+    "Category": "Compacts",
+    "Spawn Name": "issi2",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-mini-cooper-s-add-on-remplace"
+  },
+  {
+    "ID": 232,
+    "Real Name": "2015 Mini Cooper S",
+    "In-Game Name": "Weeny Issi Sport",
+    "Category": "Sports",
+    "Spawn Name": "issi3",
+    "URL": "https://www.gta5-mods.com/vehicles/austin-mini-cooper-s-add-on-tuning-livery-template-lods"
+  },
+  {
+    "ID": 233,
+    "Real Name": "2024 Bentley Flying Spur",
+    "In-Game Name": "Enus Deity",
+    "Category": "Sedans",
+    "Spawn Name": "deity",
+    "URL": "https://www.gta5-mods.com/vehicles/2024-bentley-flying-spur-w12-animated-panoramic-sunoof-badged-debadged-tuning-parts"
+  },
+  {
+    "ID": 234,
+    "Real Name": "2016 Alfa Romeo Giulia",
+    "In-Game Name": "Lampadati Komoda",
+    "Category": "Sports",
+    "Spawn Name": "komoda",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-alfa-romeo-giulia-quadrifoglio-add-on-livery-hq"
+  },
+  {
+    "ID": 235,
+    "Real Name": "2015 Dodge Charger Hellcat",
+    "In-Game Name": "Bravado Buffalo STX",
+    "Category": "Muscle",
+    "Spawn Name": "buffalo4",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-dodge-charger-hellcat-srt"
+  },
+  {
+    "ID": 236,
+    "Real Name": "1967 Rolls-Royce Silver Shadow",
+    "In-Game Name": "Enus Stafford",
+    "Category": "Sedans",
+    "Spawn Name": "stafford",
+    "URL": "https://www.gta5-mods.com/vehicles/1967-rolls-royce-silver-shadow"
+  },
+  {
+    "ID": 237,
+    "Real Name": "Cadillac XTS Limousine 2020",
+    "In-Game Name": "Dundreary Stretch",
+    "Category": "Sedans",
+    "Spawn Name": "stretch",
+    "URL": "https://gtacarmods.com/product/cadillac-xts-limousine-2020-gta-5/"
+  },
+  {
+    "ID": 238,
+    "Real Name": "Lincoln Town Car Hearse",
+    "In-Game Name": "Chariot Romero Hearse",
+    "Category": "Sedans",
+    "Spawn Name": "romero",
+    "URL": "https://www.gta5-mods.com/vehicles/lincoln-town-car-hearse-1998-add-on-lods"
+  },
+  {
+    "ID": 239,
+    "Real Name": "2022 Mercedes-Benz S-Class Brabus",
+    "In-Game Name": "Benefactor Schafter V12 Armored",
+    "Category": "Sedans",
+    "Spawn Name": "schafter4",
+    "URL": "https://www.gta5-mods.com/vehicles/2022-mercedes-benz-s-class-w223-brabus-b50"
+  },
+  {
+    "ID": 240,
+    "Real Name": "Maybach S600 2016",
+    "In-Game Name": "Benefactor Schafter LWB Armored",
+    "Category": "Sedans",
+    "Spawn Name": "schafter5",
+    "URL": "https://www.gta5-mods.com/vehicles/maybach-s600-2016-replace"
+  },
+  {
+    "ID": 241,
+    "Real Name": "Mercedes-Benz Maybach Rolf Hart",
+    "In-Game Name": "Benefactor Schafter Variant",
+    "Category": "Sedans",
+    "Spawn Name": "schafter6",
+    "URL": "https://www.gta5-mods.com/vehicles/2019-mercedes-benz-maybach-rolf-hart-mr500-e5fae15e-4d37-4318-99c0-e534cd47f7ea"
+  },
+  {
+    "ID": 242,
+    "Real Name": "Cadillac Fleetwood 1985",
+    "In-Game Name": "Albany Emperor (Beater)",
+    "Category": "Sedans",
+    "Spawn Name": "emperor2",
+    "URL": "https://www.gta5-mods.com/vehicles/cadillac-fleetwood-brougham-1985"
+  },
+  {
+    "ID": 243,
+    "Real Name": "Mercedes-Benz ML Brabus 2009",
+    "In-Game Name": "Benefactor Serrano",
+    "Category": "SUVs",
+    "Spawn Name": "serrano",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-ml-brabus-2009-monoblock-q"
+  },
+  {
+    "ID": 244,
+    "Real Name": "2020 Ford Expedition Max",
+    "In-Game Name": "Vapid Aleutian",
+    "Category": "SUVs",
+    "Spawn Name": "aleutian",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-ford-expedition-max-add-on"
+  },
+  {
+    "ID": 245,
+    "Real Name": "Cadillac Escalade 2015",
+    "In-Game Name": "Albany Cavalcade XL",
+    "Category": "SUVs",
+    "Spawn Name": "cavalcade3",
+    "URL": "https://www.gta5-mods.com/vehicles/cadillac-escalade-2015-add-on-locked"
+  },
+  {
+    "ID": 246,
+    "Real Name": "1996 Dodge Durango",
+    "In-Game Name": "Bravado Dorado",
+    "Category": "SUVs",
+    "Spawn Name": "dorado",
+    "URL": "https://www.gta5-mods.com/vehicles/1996-dodge-durango-1996-add-on-extras-lods-unlocked"
+  },
+  {
+    "ID": 247,
+    "Real Name": "Mercedes-Benz G63 AMG 6x6",
+    "In-Game Name": "Benefactor Dubsta 6x6",
+    "Category": "Off-Road",
+    "Spawn Name": "dubsta3",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-g63-amg-6x6-add-on-tuning-template"
+  },
+  {
+    "ID": 248,
+    "Real Name": "Porsche Macan Prior Design",
+    "In-Game Name": "Pfister Astron Custom",
+    "Category": "SUVs",
+    "Spawn Name": "astron2",
+    "URL": "https://libertycity.net/files/gta-5/117468-porsche-macan-prior-design-v1.2.html"
+  },
+  {
+    "ID": 249,
+    "Real Name": "Lamborghini Huracan Sterrato 2023",
+    "In-Game Name": "Coil Brawler",
+    "Category": "Off-Road",
+    "Spawn Name": "brawler",
+    "URL": "https://www.gta5-mods.com/vehicles/lamborghini-huracan-sterrato-2023-add-on-replace-tuning-fivem-lods-template"
+  },
+  {
+    "ID": 250,
+    "Real Name": "Land Rover Pickup Series 3",
+    "In-Game Name": "Canis Bodhi",
+    "Category": "Off-Road",
+    "Spawn Name": "bodhi",
+    "URL": "https://www.gta5-mods.com/vehicles/land-rover-pickup-series-3-1988-add-on-replace-livery-extras"
+  },
+  {
+    "ID": 251,
+    "Real Name": "Range Rover Vogue Mansory",
+    "In-Game Name": "Gallivanter Baller Variant",
+    "Category": "SUVs",
+    "Spawn Name": "baller5",
+    "URL": "https://www.gta5-mods.com/vehicles/range-rover-vogue-mansory-add-on-replace-39765287-d743-4d84-8806-87ca2c3102b6"
+  },
+  {
+    "ID": 252,
+    "Real Name": "2024 Toyota Grand Highlander",
+    "In-Game Name": "Gallivanter Vivanite",
+    "Category": "SUVs",
+    "Spawn Name": "vivanite",
+    "URL": "https://www.gta5-mods.com/vehicles/2024-toyota-grand-highlander-platinum-hybrid-max"
+  },
+  {
+    "ID": 253,
+    "Real Name": "2021 BMW M4 Convertible",
+    "In-Game Name": "Übermacht Sentinel",
+    "Category": "Coupes",
+    "Spawn Name": "sentinel",
+    "URL": "https://www.gta5-mods.com/vehicles/2021-bmw-m4-convertible-g83-add-on-fivem-animated-roof"
+  },
+  {
+    "ID": 254,
+    "Real Name": "BMW M2 E92 2008",
+    "In-Game Name": "Übermacht Sentinel XS",
+    "Category": "Coupes",
+    "Spawn Name": "sentinel2",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-m2-e92-2008-add-on-replace"
+  },
+  {
+    "ID": 255,
+    "Real Name": "Rolls-Royce Dawn",
+    "In-Game Name": "Enus Windsor Drop",
+    "Category": "Coupes",
+    "Spawn Name": "windsor2",
+    "URL": "https://www.gta5-mods.com/vehicles/rolls-royce-dawn"
+  },
+  {
+    "ID": 256,
+    "Real Name": "1992 Honda Prelude",
+    "In-Game Name": "Dinka Postlude",
+    "Category": "Coupes",
+    "Spawn Name": "postlude",
+    "URL": "https://www.gta5-mods.com/vehicles/1992-honda-prelude"
+  },
+  {
+    "ID": 257,
+    "Real Name": "Nissan Silvia S15",
+    "In-Game Name": "Annis Remus",
+    "Category": "Sports",
+    "Spawn Name": "remus",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-silvia-s15-tunable"
+  },
+  {
+    "ID": 258,
+    "Real Name": "Hyundai N Vision",
+    "In-Game Name": "Envisage",
+    "Category": "Sports",
+    "Spawn Name": "envisage",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-n-2025-vision-gran-turismo-add-on-cc0f6872-5686-46b3-bb4f-0857ec02fb56"
+  },
+  {
+    "ID": 259,
+    "Real Name": "2010 Dodge Challenger SRT8",
+    "In-Game Name": "Bravado Gauntlet",
+    "Category": "Muscle",
+    "Spawn Name": "gauntlet",
+    "URL": "https://www.gta5-mods.com/vehicles/2010-dodge-challenger-srt8-rampage-edition-add-on-replace-template"
+  },
+  {
+    "ID": 260,
+    "Real Name": "Dodge Charger R/T 1969",
+    "In-Game Name": "Imponte Dukes",
+    "Category": "Muscle",
+    "Spawn Name": "dukes",
+    "URL": "https://www.gta5-mods.com/vehicles/dodge-charger-r-t-1969"
+  },
+  {
+    "ID": 261,
+    "Real Name": "1970 Chevrolet Chevelle SS",
+    "In-Game Name": "Declasse Sabre Turbo",
+    "Category": "Muscle",
+    "Spawn Name": "sabregt",
+    "URL": "https://www.gta5-mods.com/vehicles/1970-chevrolet-chevelle-ss"
+  },
+  {
+    "ID": 262,
+    "Real Name": "1969 Chevrolet Camaro SS 350",
+    "In-Game Name": "Declasse Vigero",
+    "Category": "Muscle",
+    "Spawn Name": "vigero",
+    "URL": "https://www.gta5-mods.com/vehicles/1969-chevrolet-camaro-ss-350-aige/download/3417"
+  },
+  {
+    "ID": 263,
+    "Real Name": "Ford Mustang Boss 302 2013",
+    "In-Game Name": "Vapid Dominator GTX",
+    "Category": "Muscle",
+    "Spawn Name": "dominator3",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-mustang-boss-302-2013-replace-hq"
+  },
+  {
+    "ID": 264,
+    "Real Name": "Ford Mustang GT 2018",
+    "In-Game Name": "Vapid Dominator ASP",
+    "Category": "Muscle",
+    "Spawn Name": "dominator6",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-mustang-gt-2018-add-on-replace"
+  },
+  {
+    "ID": 265,
+    "Real Name": "Ford Mustang Boss 429",
+    "In-Game Name": "Vapid Dominator FX",
+    "Category": "Muscle",
+    "Spawn Name": "dominator8",
+    "URL": "https://libertycity.net/files/gta-5/197002-ford-mustang-boss-429.html"
+  },
+  {
+    "ID": 266,
+    "Real Name": "1967 Shelby Mustang GT500",
+    "In-Game Name": "Vapid Ellie",
+    "Category": "Muscle",
+    "Spawn Name": "ellie",
+    "URL": "https://www.nexusmods.com/gta5enhanced/mods/625"
+  },
+  {
+    "ID": 267,
+    "Real Name": "1977 Pontiac Firebird",
+    "In-Game Name": "Willard Faction",
+    "Category": "Muscle",
+    "Spawn Name": "faction",
+    "URL": "https://www.gta5-mods.com/vehicles/1977-pontiac-firebird-trans-am"
+  },
+  {
+    "ID": 268,
+    "Real Name": "1969 Pontiac Firebird Trans AM",
+    "In-Game Name": "Imponte Phoenix",
+    "Category": "Muscle",
+    "Spawn Name": "phoenix",
+    "URL": "https://www.gta5-mods.com/vehicles/1969-pontiac-firebired-trans-add-on"
+  },
+  {
+    "ID": 269,
+    "Real Name": "Chevrolet El Camino SS 1970",
+    "In-Game Name": "Declasse Tulip",
+    "Category": "Muscle",
+    "Spawn Name": "tulip",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-el-camino-ss-1970"
+  },
+  {
+    "ID": 270,
+    "Real Name": "Chevrolet El Camino '73",
+    "In-Game Name": "Cheval Picador",
+    "Category": "Muscle",
+    "Spawn Name": "picador",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-el-camino-73-add-on-vehfuncs-v-lods"
+  },
+  {
+    "ID": 271,
+    "Real Name": "1969 Pontiac GTO Judge",
+    "In-Game Name": "Imponte Nightshade",
+    "Category": "Muscle",
+    "Spawn Name": "nightshade",
+    "URL": "https://libertycity.net/files/gta-5/189420-1969-pontiac-gto-judge-add-on-vehfuncsv-template-reworked-2.0.html"
+  },
+  {
+    "ID": 272,
+    "Real Name": "1967 Chevrolet Impala",
+    "In-Game Name": "Imponte Ruiner ZZ-8",
+    "Category": "Muscle",
+    "Spawn Name": "ruiner3",
+    "URL": "https://www.gta5-mods.com/vehicles/1967-chevrolet-impala-sport-sedan-396-turbo-jet"
+  },
+  {
+    "ID": 273,
+    "Real Name": "Lamborghini Countach 1988",
+    "In-Game Name": "Pegassi Torero",
+    "Category": "Sports Classic",
+    "Spawn Name": "torero",
+    "URL": "https://www.gta5-mods.com/vehicles/lamborghini-countach-1988-add-on-template-extras"
+  },
+  {
+    "ID": 274,
+    "Real Name": "1987 Ferrari F40",
+    "In-Game Name": "Grotti Turismo Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "turismo2",
+    "URL": "https://www.gta5-mods.com/vehicles/1987-ferrari-f40-add-on-replace-tuning"
+  },
+  {
+    "ID": 275,
+    "Real Name": "1984 Ferrari Testarossa",
+    "In-Game Name": "Grotti Cheetah Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "cheetah2",
+    "URL": "https://www.gta5-mods.com/vehicles/1984-ferrari-testarossa"
+  },
+  {
+    "ID": 276,
+    "Real Name": "Lamborghini Diablo GTR",
+    "In-Game Name": "Pegassi Infernus Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "infernus2",
+    "URL": "https://www.gta5-mods.com/vehicles/lamborghini-diablo-gtr-add-on-tuning-template"
+  },
+  {
+    "ID": 277,
+    "Real Name": "1964 Aston Martin DB5",
+    "In-Game Name": "Dewbauchee JB 700",
+    "Category": "Sports Classic",
+    "Spawn Name": "jb700",
+    "URL": "https://www.gta5-mods.com/vehicles/1964-aston-martin-db5-vantage"
+  },
+  {
+    "ID": 278,
+    "Real Name": "Shelby 427",
+    "In-Game Name": "Declasse Mamba",
+    "Category": "Sports Classic",
+    "Spawn Name": "mamba",
+    "URL": "https://www.gta5-mods.com/vehicles/shelby427-replace"
+  },
+  {
+    "ID": 279,
+    "Real Name": "Datsun Fairlady 240Z",
+    "In-Game Name": "Karin 190z",
+    "Category": "Sports Classic",
+    "Spawn Name": "190z",
+    "URL": "https://www.gta5-mods.com/vehicles/datsun-fairlady-240z"
+  },
+  {
+    "ID": 280,
+    "Real Name": "Nissan Fairlady Z Devil Z",
+    "In-Game Name": "Invetero Coquette Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "coquette2",
+    "URL": "https://www.gta5-mods.com/vehicles/nissan-fairlady-z-s30-addon-rhd-devil-z"
+  },
+  {
+    "ID": 281,
+    "Real Name": "Chevrolet Corvette C3",
+    "In-Game Name": "Imponte Deluxo",
+    "Category": "Sports Classic",
+    "Spawn Name": "deluxo",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-corvette-c3"
+  },
+  {
+    "ID": 282,
+    "Real Name": "De Tomaso Pantera GTS",
+    "In-Game Name": "Lampadati Viseris",
+    "Category": "Sports Classic",
+    "Spawn Name": "viseris",
+    "URL": "https://www.gta5-mods.com/vehicles/de-tomaso-pantera-gts-add-on"
+  },
+  {
+    "ID": 283,
+    "Real Name": "دLamborghini Miura P400",
+    "In-Game Name": "Pegassi Monroe",
+    "Category": "Sports Classic",
+    "Spawn Name": "monroe",
+    "URL": "https://www.gta5-mods.com/vehicles/lamborghini-miura-p400-sv-72"
+  },
+  {
+    "ID": 284,
+    "Real Name": "Ford Escort Mk1",
+    "In-Game Name": "Vapid Retinue",
+    "Category": "Sports Classic",
+    "Spawn Name": "retinue",
+    "URL": "https://www.gta5-mods.com/vehicles/add-on-rhd-ford-focus-mk1-escort"
+  },
+  {
+    "ID": 285,
+    "Real Name": "Aston Martin V8 Vantage 1977",
+    "In-Game Name": "Dewbauchee Rapid GT Classic",
+    "Category": "Sports Classic",
+    "Spawn Name": "rapidgt3",
+    "URL": "https://www.gta5-mods.com/vehicles/aston-martin-v8-vantage-1977-add-on-template-extras"
+  },
+  {
+    "ID": 286,
+    "Real Name": "Ford Mustang Shelby GT500",
+    "In-Game Name": "Grotti GT500",
+    "Category": "Sports Classic",
+    "Spawn Name": "gt500",
+    "URL": "https://libertycity.net/files/gta-5/223444-ford-mustang-shelby-gt500.html"
+  },
+  {
+    "ID": 287,
+    "Real Name": "Ferrari 250 GTO 1962",
+    "In-Game Name": "Grotti Stinger GT",
+    "Category": "Sports Classic",
+    "Spawn Name": "stingergt",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-250-gto-1962-add-on-replace"
+  },
+  {
+    "ID": 288,
+    "Real Name": "Toyota Supra JZA80",
+    "In-Game Name": "Dinka Jester Classic",
+    "Category": "Sports",
+    "Spawn Name": "jester3",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-supra-jza80"
+  },
+  {
+    "ID": 289,
+    "Real Name": "2016 Honda NSX NC1",
+    "In-Game Name": "Dinka Jester",
+    "Category": "Sports",
+    "Spawn Name": "jester",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-honda-nsx-nc1"
+  },
+  {
+    "ID": 290,
+    "Real Name": "Ferrari 812 Superfast",
+    "In-Game Name": "Grotti Itali GTO",
+    "Category": "Sports",
+    "Spawn Name": "italigto",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-812-superfast"
+  },
+  {
+    "ID": 291,
+    "Real Name": "Ferrari California T 2015",
+    "In-Game Name": "Grotti Carbonizzare",
+    "Category": "Sports",
+    "Spawn Name": "carbonizzare",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-california-t-2015-replace"
+  },
+  {
+    "ID": 292,
+    "Real Name": "2014 Chevrolet Corvette C7",
+    "In-Game Name": "Invetero Coquette",
+    "Category": "Sports",
+    "Spawn Name": "coquette",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-chevrolet-corvette-c7-stingray-aige"
+  },
+  {
+    "ID": 293,
+    "Real Name": "Porsche 911 RWB",
+    "In-Game Name": "Pfister Comet Retro Custom",
+    "Category": "Sports",
+    "Spawn Name": "comet3",
+    "URL": "https://libertycity.net/files/gta-5/213436-porsche-911-rwb.html"
+  },
+  {
+    "ID": 294,
+    "Real Name": "Porsche 911 GT2 RS",
+    "In-Game Name": "Pfister Comet",
+    "Category": "Sports",
+    "Spawn Name": "comet2",
+    "URL": "https://www.gtaall.com/gta-5/cars/70613-porsche-911-997-gt3-rs-2007.html"
+  },
+  {
+    "ID": 295,
+    "Real Name": "Aston Martin Vanquish 2013",
+    "In-Game Name": "Dewbauchee Massacro",
+    "Category": "Sports",
+    "Spawn Name": "massacro",
+    "URL": "https://www.gta5-mods.com/vehicles/aston-martin-vanquish-2013"
+  },
+  {
+    "ID": 296,
+    "Real Name": "Mercedes-Benz SL65 AMG Black Series",
+    "In-Game Name": "Benefactor Feltzer",
+    "Category": "Sports",
+    "Spawn Name": "feltzer2",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-sl65-amg-black-series-r230-2009-hq-add-on-replace-animated-dirtmap-template-auto-spoiler"
+  },
+  {
+    "ID": 297,
+    "Real Name": "2018 Jaguar XE SV Project 8",
+    "In-Game Name": "Ocelot Jugular",
+    "Category": "Sports",
+    "Spawn Name": "jugular",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-jaguar-xe-sv-project-8-add-on-lods"
+  },
+  {
+    "ID": 298,
+    "Real Name": "2020 Porsche 718 Cayman GT4",
+    "In-Game Name": "Pfister Growler",
+    "Category": "Sports",
+    "Spawn Name": "growler",
+    "URL": "https://gta5mod.net/gta-5-mods/vehicles/cars/2020-porsche-718-cayman-gt4-add-on-2-0/"
+  },
+  {
+    "ID": 299,
+    "Real Name": "Audi R8 2020",
+    "In-Game Name": "Obey 10F",
+    "Category": "Sports",
+    "Spawn Name": "10f",
+    "URL": "https://www.gta5-mods.com/vehicles/audi-r8-2020-addon"
+  },
+  {
+    "ID": 300,
+    "Real Name": "Maserati MC20",
+    "In-Game Name": "Lampadati Corsita",
+    "Category": "Sports",
+    "Spawn Name": "corsita",
+    "URL": "https://www.gta5-mods.com/vehicles/maserati-mc20-add-on"
+  },
+  {
+    "ID": 301,
+    "Real Name": "2016 Tesla Model S P90D",
+    "In-Game Name": "Coil Raiden",
+    "Category": "Sports",
+    "Spawn Name": "raiden",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-tesla-model-s-p90d"
+  },
+  {
+    "ID": 302,
+    "Real Name": "Bugatti Veyron Grand Sport",
+    "In-Game Name": "Truffade Adder",
+    "Category": "Super",
+    "Spawn Name": "adder",
+    "URL": "https://www.gta5-mods.com/vehicles/bugatti-veyron-grand-sport"
+  },
+  {
+    "ID": 303,
+    "Real Name": "2017 Bugatti Chiron",
+    "In-Game Name": "Truffade Nero",
+    "Category": "Super",
+    "Spawn Name": "nero",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-bugatti-chiron-add-on-replace-auto-spoiler-hq-interior"
+  },
+  {
+    "ID": 304,
+    "Real Name": "Bugatti Divo",
+    "In-Game Name": "Truffade Thrax",
+    "Category": "Super",
+    "Spawn Name": "thrax",
+    "URL": "https://www.gta5-mods.com/vehicles/bugatti-divo-gta5korn"
+  },
+  {
+    "ID": 305,
+    "Real Name": "2014 McLaren P1",
+    "In-Game Name": "Progen T20",
+    "Category": "Super",
+    "Spawn Name": "t20",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-mclaren-p1-fb28b756-465d-43e7-b4e0-9793bfa5f714"
+  },
+  {
+    "ID": 306,
+    "Real Name": "2013-14 Pagani Huayra",
+    "In-Game Name": "Pegassi Osiris",
+    "Category": "Super",
+    "Spawn Name": "osiris",
+    "URL": "https://www.gta5-mods.com/vehicles/2013-14-pagani-huayra-aige"
+  },
+  {
+    "ID": 307,
+    "Real Name": "Mercedes-AMG Project One",
+    "In-Game Name": "Benefactor Krieger",
+    "Category": "Super",
+    "Spawn Name": "krieger",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-amg-project-one-early-alpha-wip"
+  },
+  {
+    "ID": 308,
+    "Real Name": "Lamborghini Sian FKP37",
+    "In-Game Name": "Pegassi Ignus",
+    "Category": "Super",
+    "Spawn Name": "ignus",
+    "URL": "https://www.gta5-mods.com/vehicles/lamborghini-sian-fkp37"
+  },
+  {
+    "ID": 309,
+    "Real Name": "2020 Koenigsegg Jesko",
+    "In-Game Name": "Överflöd Entity MT",
+    "Category": "Super",
+    "Spawn Name": "entity2",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-koenigsegg-jesko-add-on-engine"
+  },
+  {
+    "ID": 310,
+    "Real Name": "Koenigsegg CC8S 2002",
+    "In-Game Name": "Överflöd Entity XF",
+    "Category": "Super",
+    "Spawn Name": "entityxf",
+    "URL": "https://gamesmods.net/grand-theft-auto-v/gta-5-other-mods/108143-koenigsegg-cc8s-2002-add-on-extras-10.html"
+  },
+  {
+    "ID": 311,
+    "Real Name": "2017 Ford GT",
+    "In-Game Name": "Vapid FMJ",
+    "Category": "Super",
+    "Spawn Name": "fmj",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-ford-gt-add-on-replace-yca-game68240"
+  },
+  {
+    "ID": 312,
+    "Real Name": "2005 Ford GT",
+    "In-Game Name": "Vapid Bullet",
+    "Category": "Super",
+    "Spawn Name": "bullet",
+    "URL": "https://www.gta5-mods.com/vehicles/2005-ford-gt-aige"
+  },
+  {
+    "ID": 313,
+    "Real Name": "Gallardo LP570-4 Superleggera",
+    "In-Game Name": "Pegassi Vacca",
+    "Category": "Super",
+    "Spawn Name": "vacca",
+    "URL": "https://www.gta5-mods.com/vehicles/gallardo-lp-570-4-11-superleggera"
+  },
+  {
+    "ID": 314,
+    "Real Name": "2025 Rimac Nevera R",
+    "In-Game Name": "Coil Cyclone II",
+    "Category": "Super",
+    "Spawn Name": "cyclone2",
+    "URL": "https://www.gta5-mods.com/vehicles/2025-rimac-nevera-r-add-on"
+  },
+  {
+    "ID": 315,
+    "Real Name": "2018 Lamborghini Terzo Millennio",
+    "In-Game Name": "Pegassi Tezeract",
+    "Category": "Super",
+    "Spawn Name": "tezeract",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-lamborghini-terzo-millennio-concept-car-add-on-l-manual-spoiler-l-hq"
+  },
+  {
+    "ID": 316,
+    "Real Name": "Jaguar C-X75",
+    "In-Game Name": "Ocelot XA-21",
+    "Category": "Super",
+    "Spawn Name": "xa21",
+    "URL": "https://www.gta5-mods.com/vehicles/jaguar-c-x75"
+  },
+  {
+    "ID": 317,
+    "Real Name": "Ducati 1199 Panigale",
+    "In-Game Name": "Pegassi Bati 801",
+    "Category": "Motorcycles",
+    "Spawn Name": "bati",
+    "URL": "https://www.gta5-mods.com/vehicles/ducati-1199-panigale-add-on-tunable-imtaj"
+  },
+  {
+    "ID": 318,
+    "Real Name": "Suzuki Hayabusa 2015",
+    "In-Game Name": "Shitzu Hakuchou",
+    "Category": "Motorcycles",
+    "Spawn Name": "hakuchou",
+    "URL": "https://www.gta5-mods.com/vehicles/suzuki-hayabusa-gsx1300-2015-v1-0-add-on-tunable"
+  },
+  {
+    "ID": 319,
+    "Real Name": "Suzuki Hayabusa Gen 2",
+    "In-Game Name": "Shitzu Hakuchou Drag",
+    "Category": "Motorcycles",
+    "Spawn Name": "hakuchou2",
+    "URL": "https://www.gta5-mods.com/vehicles/suzuki-hayabusa-gen-2-add-on-highquality"
+  },
+  {
+    "ID": 320,
+    "Real Name": "2020 Honda CBR1000RR-R",
+    "In-Game Name": "Dinka Double T",
+    "Category": "Motorcycles",
+    "Spawn Name": "double",
+    "URL": "https://www.gta5-mods.com/vehicles/2020-honda-cbr1000rr-r-add-on-tuning-sd-sp"
+  },
+  {
+    "ID": 321,
+    "Real Name": "2006 Honda CR250",
+    "In-Game Name": "Maibatsu Sanchez",
+    "Category": "Motorcycles",
+    "Spawn Name": "sanchez",
+    "URL": "https://www.gta5-mods.com/vehicles/2006-honda-cr250"
+  },
+  {
+    "ID": 322,
+    "Real Name": "KTM450 RVCustoms",
+    "In-Game Name": "Nagasaki BF400",
+    "Category": "Motorcycles",
+    "Spawn Name": "bf400",
+    "URL": "https://de.gta5-mods.com/vehicles/ktm450-rvcustoms-add-on-fivem-template"
+  },
+  {
+    "ID": 323,
+    "Real Name": "Harley-Davidson Fat Boy Lo Racing Bobber Lost MC Custom",
+    "In-Game Name": "LCC Hexer",
+    "Category": "Motorcycles",
+    "Spawn Name": "hexer",
+    "URL": "https://www.gta5-mods.com/vehicles/harley-davidson-fat-boy-lo-racing-bobber-lost-mc-custom-animated-replace"
+  },
+  {
+    "ID": 324,
+    "Real Name": "Harley-Davidson Fat Boy",
+    "In-Game Name": "Western Bagger",
+    "Category": "Motorcycles",
+    "Spawn Name": "bagger",
+    "URL": "https://www.gta5-mods.com/vehicles/harley-davidson-fat-boy-terminator-2-hq-add-on"
+  },
+  {
+    "ID": 325,
+    "Real Name": "Harley-Davidson Street Glide",
+    "In-Game Name": "Western Daemon",
+    "Category": "Motorcycles",
+    "Spawn Name": "daemon",
+    "URL": "https://www.gta5-mods.com/vehicles/harley-davidson-flhxs-street-glide-special-2018-addon-replace-fivem"
+  },
+  {
+    "ID": 326,
+    "Real Name": "Harley-Davidson Iron 883",
+    "In-Game Name": "LCC FCR 1000 Custom",
+    "Category": "Motorcycles",
+    "Spawn Name": "fcr2",
+    "URL": "https://www.gta5-mods.com/vehicles/harley-davidson-xl883n-sportster-iron-883-2017-add-on"
+  },
+  {
+    "ID": 327,
+    "Real Name": "BMW S1000 RR 2019",
+    "In-Game Name": "Pegassi Vortex",
+    "Category": "Motorcycles",
+    "Spawn Name": "vortex",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-s1000-rr-2019-add-on-tunable-fivem"
+  },
+  {
+    "ID": 328,
+    "Real Name": "Ducati V4",
+    "In-Game Name": "Nagasaki Shotaro",
+    "Category": "Motorcycles",
+    "Spawn Name": "shotaro",
+    "URL": "https://libertycity.net/files/gta-5/216589-ducati-v4.html"
+  },
+  {
+    "ID": 329,
+    "Real Name": "Indian Scout Bobber",
+    "In-Game Name": "Western Wolfsbane",
+    "Category": "Motorcycles",
+    "Spawn Name": "wolfsbane",
+    "URL": "https://libertycity.net/files/gta-5/197354-indian-scout-bobber.html"
+  },
+  {
+    "ID": 330,
+    "Real Name": "Ford F-150 XLT 2021",
+    "In-Game Name": "Vapid Trophy Truck",
+    "Category": "Off-Road",
+    "Spawn Name": "trophytruck",
+    "URL": "https://www.gtaall.com/gta-5/cars/155529-ford-f-150-xlt-supercrew-2021.html"
+  },
+  {
+    "ID": 331,
+    "Real Name": "Peugeot 3008 Dakar",
+    "In-Game Name": "Vapid Desert Raid",
+    "Category": "Off-Road",
+    "Spawn Name": "trophytruck2",
+    "URL": "https://www.gta5-mods.com/vehicles/peugeot-3008-dakar-fivem-add-on"
+  },
+  {
+    "ID": 332,
+    "Real Name": "2018 Can-Am Maverick",
+    "In-Game Name": "Maxwell Outlaw",
+    "Category": "Off-Road",
+    "Spawn Name": "outlaw",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-can-am-maverick-add-on-extras-dirt"
+  },
+  {
+    "ID": 333,
+    "Real Name": "2016 Ariel Nomad",
+    "In-Game Name": "Maxwell Vagrant",
+    "Category": "Off-Road",
+    "Spawn Name": "vagrant",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-ariel-nomad-add-on-replace-unlocked-livery-extras"
+  },
+  {
+    "ID": 334,
+    "Real Name": "Jeep Willys MB",
+    "In-Game Name": "Vapid Winky",
+    "Category": "Off-Road",
+    "Spawn Name": "winky",
+    "URL": "https://www.gta5-mods.com/vehicles/jeep-willys-mb-add-on-extras"
+  },
+  {
+    "ID": 335,
+    "Real Name": "2018 F150 SEMAR Marina",
+    "In-Game Name": "Vapid Caracara",
+    "Category": "Off-Road",
+    "Spawn Name": "caracara",
+    "URL": "https://libertycity.net/files/gta-5/205173-2018-f150-semar-marina-minigun-mexicomod-replacefivem.html"
+  },
+  {
+    "ID": 336,
+    "Real Name": "Chevrolet Silverado 454SS 1990",
+    "In-Game Name": "Declasse Walton L35",
+    "Category": "Off-Road",
+    "Spawn Name": "waltonl35",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-silverado-454ss-1990-replace-l-fivem-jorge13570"
+  },
+  {
+    "ID": 337,
+    "Real Name": "Dodge Power Wagon 1951",
+    "In-Game Name": "Bravado Duneloader",
+    "Category": "Off-Road",
+    "Spawn Name": "duneloader",
+    "URL": "https://www.gtaall.com/gta-5/cars/181271-dodge-power-wagon-1951add-on.html"
+  },
+  {
+    "ID": 338,
+    "Real Name": "1971 Meyers Manx",
+    "In-Game Name": "BF Bifta",
+    "Category": "Off-Road",
+    "Spawn Name": "bifta",
+    "URL": "https://www.gta5-mods.com/vehicles/1971-meyers-manx-add-on-template-tuning-lods-extras-ao-animated-engine"
+  },
+  {
+    "ID": 339,
+    "Real Name": "1969 VW Baja Bug",
+    "In-Game Name": "BF Injection",
+    "Category": "Off-Road",
+    "Spawn Name": "injection",
+    "URL": "https://www.gta5-mods.com/vehicles/1969-volkswagen-class-5-1600-baja-bug-add-on-template-lods-extras-rendering-animated-engine"
+  },
+  {
+    "ID": 340,
+    "Real Name": "Citroen E-Mehari 2017",
+    "In-Game Name": "Canis Kalahari",
+    "Category": "Off-Road",
+    "Spawn Name": "kalahari",
+    "URL": "https://www.gta5-mods.com/vehicles/citroen-e-mehari-2017-add-on"
+  },
+  {
+    "ID": 341,
+    "Real Name": "Ford F-650 Super Duty",
+    "In-Game Name": "Vapid Guardian",
+    "Category": "Industrial",
+    "Spawn Name": "guardian",
+    "URL": "https://www.gtaall.com/gta-5/cars/221525-ford-f-650-super-duty-crew-cab-copper-rust.html"
+  },
+  {
+    "ID": 342,
+    "Real Name": "Kenworth T800 Dump Truck",
+    "In-Game Name": "HVY Biff",
+    "Category": "Industrial",
+    "Spawn Name": "biff",
+    "URL": "https://www.gta5-mods.com/vehicles/kenworth-t800-commercial-dump-truck"
+  },
+  {
+    "ID": 343,
+    "Real Name": "Kenworth T800 Cement Mixer",
+    "In-Game Name": "HVY Mixer",
+    "Category": "Industrial",
+    "Spawn Name": "mixer",
+    "URL": "https://www.gta5-mods.com/vehicles/kenworth-t800-cement-mixer-truck-replace"
+  },
+  {
+    "ID": 344,
+    "Real Name": "Brute Tipper Mixer",
+    "In-Game Name": "HVY Mixer (Variant)",
+    "Category": "Industrial",
+    "Spawn Name": "mixer2",
+    "URL": "https://www.gta5-mods.com/vehicles/brute-tipper-based-mixer-classic-add-on"
+  },
+  {
+    "ID": 345,
+    "Real Name": "2023 Mack Granite",
+    "In-Game Name": "Brute Tipper (Variant)",
+    "Category": "Industrial",
+    "Spawn Name": "tipper2",
+    "URL": "https://www.baggedcustoms.com/mods/baggedcustoms-2023-mack-granite-add-onfivem.html"
+  },
+  {
+    "ID": 346,
+    "Real Name": "2012 Kenworth T440 Dump",
+    "In-Game Name": "JoBuilt Rubble",
+    "Category": "Industrial",
+    "Spawn Name": "rubble",
+    "URL": "https://mk.gta5-mods.com/vehicles/2012-kenworth-t440-damp-version"
+  },
+  {
+    "ID": 347,
+    "Real Name": "2008 Ford F-250 King Ranch",
+    "In-Game Name": "Vapid Sadler",
+    "Category": "Utility",
+    "Spawn Name": "sadler",
+    "URL": "https://www.gta5-mods.com/vehicles/2008-f-250-king-ranch"
+  },
+  {
+    "ID": 348,
+    "Real Name": "Kenworth T440 Heavy Wrecker",
+    "In-Game Name": "Towtruck",
+    "Category": "Utility",
+    "Spawn Name": "towtruck",
+    "URL": "https://www.gta5-mods.com/vehicles/non-els-fivem-ready-kenworth-t440-heavy-wrecker"
+  },
+  {
+    "ID": 349,
+    "Real Name": "Tow Truck Wrecker Pack",
+    "In-Game Name": "Towtruck (Variant)",
+    "Category": "Utility",
+    "Spawn Name": "towtruck2",
+    "URL": "https://modshost.co/gta5/vehicles/tow-truck-wrecker-pack/"
+  },
+  {
+    "ID": 350,
+    "Real Name": "Tatra T815",
+    "In-Game Name": "Utility Truck (Variant)",
+    "Category": "Utility",
+    "Spawn Name": "utilitytruck2",
+    "URL": "https://libertycity.net/files/gta-5/222172-tatra-t815.html"
+  },
+  {
+    "ID": 351,
+    "Real Name": "Sandking Flatbed Truck",
+    "In-Game Name": "Utility Truck (Variant)",
+    "Category": "Utility",
+    "Spawn Name": "utilitytruck3",
+    "URL": "https://www.gta5-mods.com/tools/vapid-sandking-flatbed-truck-tolgagures"
+  },
+  {
+    "ID": 352,
+    "Real Name": "1990 K-701 Kirovets Tractor",
+    "In-Game Name": "Tractor",
+    "Category": "Utility",
+    "Spawn Name": "tractor2",
+    "URL": "https://gta5mod.net/gta-5-mods/vehicles/tractor/1990-k-701-kirovets-add-on-extras-v1-0/"
+  },
+  {
+    "ID": 353,
+    "Real Name": "Old Tractor Retextured Ford",
+    "In-Game Name": "Tractor (Classic)",
+    "Category": "Utility",
+    "Spawn Name": "tractor",
+    "URL": "https://t.me/libertycity_files_bot?start=MTI1MTUy"
+  },
+  {
+    "ID": 354,
+    "Real Name": "Limo Golf Cart",
+    "In-Game Name": "Caddy",
+    "Category": "Utility",
+    "Spawn Name": "caddy",
+    "URL": "https://www.gta5-mods.com/vehicles/limo-golf-cart-add-on-replace"
+  },
+  {
+    "ID": 355,
+    "Real Name": "Airport Trailers",
+    "In-Game Name": "Airtug",
+    "Category": "Utility",
+    "Spawn Name": "airtug",
+    "URL": "https://libertycity.net/files/gta-5/119525-airport-trailers-add-on-1.0.html"
+  },
+  {
+    "ID": 356,
+    "Real Name": "Airport Trunk Pushback",
+    "In-Game Name": "Ripley",
+    "Category": "Utility",
+    "Spawn Name": "ripley",
+    "URL": "https://www.gta5-mods.com/vehicles/airport-trunk-fuel-staircase-pushback-add-on"
+  },
+  {
+    "ID": 357,
+    "Real Name": "Jack Sheepe Lawn Remower",
+    "In-Game Name": "Mower",
+    "Category": "Utility",
+    "Spawn Name": "mower",
+    "URL": "https://www.gta5-mods.com/vehicles/jack-sheepe-lawn-remower"
+  },
+  {
+    "ID": 358,
+    "Real Name": "Portuguese Trashmaster Cascais - Mercedes-Benz Actros",
+    "In-Game Name": "Brute Trashmaster",
+    "Category": "Utility",
+    "Spawn Name": "trash",
+    "URL": "https://www.gta5-mods.com/vehicles/els-mapped-garbage-truck"
+  },
+  {
+    "ID": 359,
+    "Real Name": "Waste Management Truck",
+    "In-Game Name": "Brute Trashmaster 2",
+    "Category": "Utility",
+    "Spawn Name": "trash2",
+    "URL": "https://libertycity.net/files/gta-5/100697-mercedes-benz-l1620-garbage-compactor.html"
+  },
+  {
+    "ID": 360,
+    "Real Name": "Man Kat 8x8",
+    "In-Game Name": "MTL Wastelander",
+    "Category": "Utility",
+    "Spawn Name": "wastelander",
+    "URL": "https://www.gta5-mods.com/vehicles/man-kat-8x8-add-on-vehfuncs-v"
+  },
+  {
+    "ID": 361,
+    "Real Name": "2024 Ram 5500 Wrecker",
+    "In-Game Name": "Towtruck (Variant)",
+    "Category": "Utility",
+    "Spawn Name": "towtruck3",
+    "URL": "https://libertycity.net/files/gta-5/223731-2024-ram-5500-wrecker.html"
+  },
+  {
+    "ID": 362,
+    "Real Name": "Ford Econoline E-150 1992",
+    "In-Game Name": "Bravado Youga",
+    "Category": "Vans",
+    "Spawn Name": "youga",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-econoline-e-150-1992-add-on-mikeyboy242424"
+  },
+  {
+    "ID": 363,
+    "Real Name": "Chevrolet Express Armored",
+    "In-Game Name": "Declasse Burrito",
+    "Category": "Vans",
+    "Spawn Name": "burrito",
+    "URL": "https://es.gta5-mods.com/vehicles/chevrolet-express-armored-cit-add-on-template"
+  },
+  {
+    "ID": 364,
+    "Real Name": "GMC Vandura A-Team Van",
+    "In-Game Name": "Declasse Gang Burrito",
+    "Category": "Vans",
+    "Spawn Name": "gburrito",
+    "URL": "https://www.gta5-mods.com/vehicles/gmc-vandura-83-a-team-van-add-on"
+  },
+  {
+    "ID": 365,
+    "Real Name": "2011 Ford E350 Camper Van Edition",
+    "In-Game Name": "Bravado Rumpo Custom",
+    "Category": "Vans",
+    "Spawn Name": "rumpo3",
+    "URL": "https://libertycity.net/files/gta-5/222546-2011-ford-e350-camper-van-edition.html"
+  },
+  {
+    "ID": 366,
+    "Real Name": "Chevrolet Step Van 1968",
+    "In-Game Name": "Brute Boxville",
+    "Category": "Vans",
+    "Spawn Name": "boxville",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-step-van-1968-add-on-animated-replace-lods"
+  },
+  {
+    "ID": 367,
+    "Real Name": "1988 Fleetwood Bounder",
+    "In-Game Name": "Zirconium Journey",
+    "Category": "Vans",
+    "Spawn Name": "journey",
+    "URL": "https://www.gta5-mods.com/vehicles/1988-fleetwood-bounder-from-breaking-bad"
+  },
+  {
+    "ID": 368,
+    "Real Name": "Taco Van",
+    "In-Game Name": "Taco Bomb",
+    "Category": "Vans",
+    "Spawn Name": "taco",
+    "URL": "https://www.gta5-mods.com/vehicles/brute-boxville-mapped-taco-van-replace-add-on-liveries"
+  },
+  {
+    "ID": 369,
+    "Real Name": "VW Transporter 1960",
+    "In-Game Name": "BF Surfer Custom",
+    "Category": "Vans",
+    "Spawn Name": "surfer2",
+    "URL": "https://www.gta5-mods.com/vehicles/volkswagen-transporter-1960"
+  },
+  {
+    "ID": 370,
+    "Real Name": "Chevrolet Van G20 Slab",
+    "In-Game Name": "Brute Camper",
+    "Category": "Vans",
+    "Spawn Name": "camper",
+    "URL": "https://libertycity.net/files/gta-5/220238-chevrolet-van-g20-slab.html"
+  },
+  {
+    "ID": 371,
+    "Real Name": "Chevrolet Silverado 2020",
+    "In-Game Name": "Vapid Bobcat XL",
+    "Category": "Vans",
+    "Spawn Name": "bobcatxl",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-silverado-2020-single-cab-addon-repalce-fivem-unlocked"
+  },
+  {
+    "ID": 372,
+    "Real Name": "Ford Transit",
+    "In-Game Name": "Vapid Speedo (Clown)",
+    "Category": "Vans",
+    "Spawn Name": "speedo2",
+    "URL": "https://libertycity.net/files/gta-5/219471-ford-transit.html"
+  },
+  {
+    "ID": 373,
+    "Real Name": "F-35B Lightning II",
+    "In-Game Name": "Mammoth Hydra",
+    "Category": "Planes",
+    "Spawn Name": "hydra",
+    "URL": "https://www.gta5-mods.com/vehicles/f-35b-lightning-ii-add-on"
+  },
+  {
+    "ID": 374,
+    "Real Name": "A-10C Thunderbolt II",
+    "In-Game Name": "B-11 Strikeforce",
+    "Category": "Planes",
+    "Spawn Name": "strikeforce",
+    "URL": "https://www.gta5-mods.com/vehicles/a-10c-thunderbolt-ii-add-on-custom-weapons"
+  },
+  {
+    "ID": 375,
+    "Real Name": "P-51D Mustang",
+    "In-Game Name": "P-45 Nokota",
+    "Category": "Planes",
+    "Spawn Name": "nokota",
+    "URL": "https://www.gta5-mods.com/vehicles/p-51d-30-mustang-add-on"
+  },
+  {
+    "ID": 376,
+    "Real Name": "Embraer A-29B Super Tucano",
+    "In-Game Name": "Western Rogue",
+    "Category": "Planes",
+    "Spawn Name": "rogue",
+    "URL": "https://www.gta5-mods.com/vehicles/embraer-a-29b-super-tucano-add-on"
+  },
+  {
+    "ID": 377,
+    "Real Name": "Cessna 550 Citation II",
+    "In-Game Name": "Buckingham Luxor",
+    "Category": "Planes",
+    "Spawn Name": "luxor",
+    "URL": "https://libertycity.net/files/gta-5/206670-cessna-550-citation-ii.html"
+  },
+  {
+    "ID": 378,
+    "Real Name": "Bombardier CRJ-700",
+    "In-Game Name": "Buckingham Luxor Deluxe",
+    "Category": "Planes",
+    "Spawn Name": "luxor2",
+    "URL": "https://www.gta5-mods.com/vehicles/bombardier-crj-700-add-on-liveries"
+  },
+  {
+    "ID": 379,
+    "Real Name": "Boeing 737-200",
+    "In-Game Name": "Buckingham Miljet",
+    "Category": "Planes",
+    "Spawn Name": "miljet",
+    "URL": "https://www.gta5-mods.com/vehicles/boeing-737-200-add-on"
+  },
+  {
+    "ID": 380,
+    "Real Name": "Cessna 172N Skyhawk II",
+    "In-Game Name": "JoBuilt Mammatus",
+    "Category": "Planes",
+    "Spawn Name": "mammatus",
+    "URL": "https://www.gta5-mods.com/vehicles/cessna-172n-skyhawk-ii-add-on"
+  },
+  {
+    "ID": 381,
+    "Real Name": "Piper Aerostar 700P",
+    "In-Game Name": "JoBuilt Velum",
+    "Category": "Planes",
+    "Spawn Name": "velum",
+    "URL": "https://www.gta5-mods.com/vehicles/piper-aerostar-700p-add-on"
+  },
+  {
+    "ID": 382,
+    "Real Name": "Extra 300L",
+    "In-Game Name": "Western Mallard",
+    "Category": "Planes",
+    "Spawn Name": "stunt",
+    "URL": "https://www.gta5-mods.com/vehicles/extra-300l-escuadrilla-de-alta-acrobacia-halcones"
+  },
+  {
+    "ID": 383,
+    "Real Name": "Air Tractor AT-802",
+    "In-Game Name": "Western Duster",
+    "Category": "Planes",
+    "Spawn Name": "duster",
+    "URL": "https://zh.gta5-mods.com/vehicles/air-tractor-at-802-502-crop-duster-add-on-replace"
+  },
+  {
+    "ID": 384,
+    "Real Name": "Tu-160 White Swan",
+    "In-Game Name": "RO-86 Alkonost",
+    "Category": "Planes",
+    "Spawn Name": "alkonost",
+    "URL": "https://libertycity.net/files/gta-5/93104-tu-160-white-swan-add-on-replace-1.1.html"
+  },
+  {
+    "ID": 385,
+    "Real Name": "CV-22B Osprey",
+    "In-Game Name": "Mammoth Avenger",
+    "Category": "Planes",
+    "Spawn Name": "avenger",
+    "URL": "https://www.gta5-mods.com/vehicles/cv-22b-osprey-vtol"
+  },
+  {
+    "ID": 386,
+    "Real Name": "Embraer Phenom 300",
+    "In-Game Name": "Buckingham Nimbus",
+    "Category": "Planes",
+    "Spawn Name": "nimbus",
+    "URL": "https://www.gta5-mods.com/vehicles/embraer-phenom-300-add-on-tuning-lods"
+  },
+  {
+    "ID": 387,
+    "Real Name": "Cirrus SF50 Vision",
+    "In-Game Name": "Buckingham Vestra",
+    "Category": "Planes",
+    "Spawn Name": "vestra",
+    "URL": "https://libertycity.net/files/gta-5/118400-cirrus-sf50-vision-add-on-working-emergency-parachute-1.0.html"
+  },
+  {
+    "ID": 388,
+    "Real Name": "B-2A Spirit Redux",
+    "In-Game Name": "Volatol",
+    "Category": "Planes",
+    "Spawn Name": "volatol",
+    "URL": "https://www.gta5-mods.com/vehicles/b-2a-spirit-redux-add-on-lod"
+  },
+  {
+    "ID": 389,
+    "Real Name": "Canadair CL-415",
+    "In-Game Name": "Mammoth Tula",
+    "Category": "Planes",
+    "Spawn Name": "tula",
+    "URL": "https://www.gta5-mods.com/vehicles/canadair-cl-415-add-on-working-water"
+  },
+  {
+    "ID": 390,
+    "Real Name": "Icon A5 Sport",
+    "In-Game Name": "Western Seabreeze",
+    "Category": "Planes",
+    "Spawn Name": "seabreeze",
+    "URL": "https://libertycity.net/files/gta-5/93849-icon-a5-sport-add-on.html"
+  },
+  {
+    "ID": 391,
+    "Real Name": "North American B-25 Mitchell",
+    "In-Game Name": "Mammoth Mogul",
+    "Category": "Planes",
+    "Spawn Name": "mogul",
+    "URL": "https://www.gta5-mods.com/vehicles/north-american-b-25-mitchell-add-on"
+  },
+  {
+    "ID": 392,
+    "Real Name": "F-35C Lightning II",
+    "In-Game Name": "F-160 Raiju",
+    "Category": "Planes",
+    "Spawn Name": "raiju",
+    "URL": "https://www.gta5-mods.com/vehicles/f-35c-lightning-ii-add-on"
+  },
+  {
+    "ID": 393,
+    "Real Name": "Mikoyan-Gurevich MiG-15",
+    "In-Game Name": "V-65 Molotok",
+    "Category": "Planes",
+    "Spawn Name": "molotok",
+    "URL": "https://www.gta5-mods.com/vehicles/mikoyan-gurevich-mig-15-add-on-replace"
+  },
+  {
+    "ID": 394,
+    "Real Name": "De Havilland DHC-6 Twin Otter",
+    "In-Game Name": "Streamer216",
+    "Category": "Planes",
+    "Spawn Name": "streamer216",
+    "URL": "https://www.gta5-mods.com/vehicles/de-havilland-canada-dhc-6-300-twin-otter-add-on-i-liveries"
+  },
+  {
+    "ID": 395,
+    "Real Name": "Piper PA-28R Arrow III",
+    "In-Game Name": "JoBuilt Velum 5-Seater",
+    "Category": "Planes",
+    "Spawn Name": "velum2",
+    "URL": "https://tr.gta5-mods.com/vehicles/piper-pa-28r-201-arrow-iii-add-on-tuning"
+  },
+  {
+    "ID": 396,
+    "Real Name": "2015 Dodge Charger Pursuit",
+    "In-Game Name": "Police Interceptor",
+    "Category": "Emergency",
+    "Spawn Name": "police3",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-dodge-charger-pursuit-1-0-0"
+  },
+  {
+    "ID": 397,
+    "Real Name": "2016 Unmarked Dodge Charger",
+    "In-Game Name": "FIB (Buffalo)",
+    "Category": "Emergency",
+    "Spawn Name": "fbi",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-els-unmarked-dodge-charger"
+  },
+  {
+    "ID": 398,
+    "Real Name": "2013 Harley-Davidson Electraglide",
+    "In-Game Name": "Police Bike",
+    "Category": "Emergency",
+    "Spawn Name": "policeb",
+    "URL": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/11807-2013-chp-harley-davidson-electraglide/"
+  },
+  {
+    "ID": 399,
+    "Real Name": "2014 Police Mercedes Sprinter",
+    "In-Game Name": "Police Transporter",
+    "Category": "Emergency",
+    "Spawn Name": "policet",
+    "URL": "https://www.gta5-mods.com/vehicles/2014-police-mercedes-sprinter-els-enabled"
+  },
+  {
+    "ID": 400,
+    "Real Name": "Chevrolet Blazer BOPE",
+    "In-Game Name": "North Yankton Rancher",
+    "Category": "Emergency",
+    "Spawn Name": "policeold2",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-blazer-bope"
+  },
+  {
+    "ID": 401,
+    "Real Name": "2011 Crown Victoria Interceptor",
+    "In-Game Name": "Stanier LE Cruiser",
+    "Category": "Emergency",
+    "Spawn Name": "police5",
+    "URL": "https://fr.gta5-mods.com/vehicles/lasd-2011-crown-victoria-police-interceptor"
+  },
+  {
+    "ID": 402,
+    "Real Name": "2018 Dodge Demon 170 LEO",
+    "In-Game Name": "Gauntlet Interceptor",
+    "Category": "Emergency",
+    "Spawn Name": "polgauntlet",
+    "URL": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/54081-2018-dodge-demon-170-leo-wm/"
+  },
+  {
+    "ID": 403,
+    "Real Name": "Hummer H2 Police",
+    "In-Game Name": "Police Patriot",
+    "Category": "Emergency",
+    "Spawn Name": "polpatriot",
+    "URL": "https://libertycity.net/files/gta-5/207965-hummer-h2-police.html"
+  },
+  {
+    "ID": 404,
+    "Real Name": "1974 Dodge Monaco Police",
+    "In-Game Name": "Police Greenwood",
+    "Category": "Emergency",
+    "Spawn Name": "polgreenwood",
+    "URL": "https://www.gta5-mods.com/vehicles/1974-dodge-monaco-police-animated-wiper"
+  },
+  {
+    "ID": 405,
+    "Real Name": "2013 Ford Police Interceptor",
+    "In-Game Name": "Police Dorado",
+    "Category": "Emergency",
+    "Spawn Name": "poldorado",
+    "URL": "https://www.lcpdfr.com/downloads/gta5mods/vehiclemodels/50945-non-els-2013-fpiu-the-rookie-tv-show/"
+  },
+  {
+    "ID": 406,
+    "Real Name": "Chevy Impala Police",
+    "In-Game Name": "Police Impaler SZ",
+    "Category": "Emergency",
+    "Spawn Name": "polimpaler",
+    "URL": "https://www.gta5-mods.com/vehicles/bcso-los-santos-police-impala-els-1-1"
+  },
+  {
+    "ID": 407,
+    "Real Name": "Lenco BearCat",
+    "In-Game Name": "Securicar",
+    "Category": "Emergency",
+    "Spawn Name": "stockade",
+    "URL": "https://www.gta5-mods.com/vehicles/lore-bearcat"
+  },
+  {
+    "ID": 408,
+    "Real Name": "BYD F3 Serbian Army",
+    "In-Game Name": "Canis Crusader",
+    "Category": "Military",
+    "Spawn Name": "crusader",
+    "URL": "https://www.gtainside.com/en/gta5/cars/216470-byd-f3-vojska-srbije-serbian-army-replace-els/"
+  },
+  {
+    "ID": 409,
+    "Real Name": "Toyota Hilux Army Libya",
+    "In-Game Name": "Karin Technical",
+    "Category": "Military",
+    "Spawn Name": "technical",
+    "URL": "https://ko.gta5-mods.com/vehicles/toyota-hilux-army-libya-abdo-libya"
+  },
+  {
+    "ID": 410,
+    "Real Name": "Oshkosh JLTV",
+    "In-Game Name": "Karin Technical Custom",
+    "Category": "Military",
+    "Spawn Name": "technical3",
+    "URL": "https://libertycity.net/files/gta-5/197664-oshkosh-jltv.html"
+  },
+  {
+    "ID": 411,
+    "Real Name": "M1151 HMMWV",
+    "In-Game Name": "HVY Menacer",
+    "Category": "Military",
+    "Spawn Name": "menacer",
+    "URL": "https://libertycity.net/files/gta-5/213860-m1151-hmmwv.html"
+  },
+  {
+    "ID": 412,
+    "Real Name": "Death Race Ford Mustang",
+    "In-Game Name": "Weaponized Tampa",
+    "Category": "Military",
+    "Spawn Name": "tampa3",
+    "URL": "https://www.gta5-mods.com/vehicles/death-race-ford-mustang"
+  },
+  {
+    "ID": 413,
+    "Real Name": "Oshkosh M-ATV",
+    "In-Game Name": "Armored Boxville",
+    "Category": "Military",
+    "Spawn Name": "boxville5",
+    "URL": "https://www.gta5-mods.com/vehicles/oshkosh-m-atv-addon-replace-unlocked"
+  },
+  {
+    "ID": 414,
+    "Real Name": "Lotus Esprit S1",
+    "In-Game Name": "Ocelot Stromberg",
+    "Category": "Military",
+    "Spawn Name": "stromberg",
+    "URL": "https://www.gta5-mods.com/vehicles/lotus-esprit-s1-add-on-vehfuncs-v"
+  },
+  {
+    "ID": 415,
+    "Real Name": "1989 Batmobile",
+    "In-Game Name": "Grotti Vigilante",
+    "Category": "Military",
+    "Spawn Name": "vigilante",
+    "URL": "https://www.gta5-mods.com/vehicles/1989-batmobile"
+  },
+  {
+    "ID": 416,
+    "Real Name": "Speed Racer Mach 5",
+    "In-Game Name": "Declasse Scramjet",
+    "Category": "Military",
+    "Spawn Name": "scramjet",
+    "URL": "https://www.gta5-mods.com/paintjobs/speed-racer-mach-5-mod-for-declasse-scramjet"
+  },
+  {
+    "ID": 417,
+    "Real Name": "Star Wars Speeder",
+    "In-Game Name": "Oppressor Mk II",
+    "Category": "Military",
+    "Spawn Name": "oppressor2",
+    "URL": "https://www.gta5-mods.com/vehicles/star-wars-speeder-add-on"
+  },
+  {
+    "ID": 418,
+    "Real Name": "Jackal MWMIK",
+    "In-Game Name": "HVY Barrage",
+    "Category": "Military",
+    "Spawn Name": "barrage",
+    "URL": "https://libertycity.net/files/gta-5/193250-jackal-mwmik-add-on-lods-1.0.html"
+  },
+  {
+    "ID": 419,
+    "Real Name": "Humvee Serbian Troops",
+    "In-Game Name": "Duke O'Death",
+    "Category": "Military",
+    "Spawn Name": "duke",
+    "URL": "https://libertycity.net/files/gta-5/196927-humvee-serbian-troops.html"
+  },
+  {
+    "ID": 420,
+    "Real Name": "Mercedes Citaro Lurraldebus",
+    "In-Game Name": "City Bus",
+    "Category": "Service",
+    "Spawn Name": "bus",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-citaro-lurraldebus-template-replace"
+  },
+  {
+    "ID": 421,
+    "Real Name": "Neoplan N4020",
+    "In-Game Name": "Airport Bus",
+    "Category": "Service",
+    "Spawn Name": "airbus",
+    "URL": "https://fr.gta5-mods.com/vehicles/neoplan-n4020"
+  },
+  {
+    "ID": 422,
+    "Real Name": "Mercedes Zetros Bundeswehr",
+    "In-Game Name": "MTL Brickade",
+    "Category": "Service",
+    "Spawn Name": "brickade",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-zetros-bundeswehr-add-on"
+  },
+  {
+    "ID": 423,
+    "Real Name": "MTL Brickade RV/Motorhome/Expedition",
+    "In-Game Name": "Brickade 6x6",
+    "Category": "Service",
+    "Spawn Name": "brickade2",
+    "URL": "https://www.gta5-mods.com/vehicles/mtl-brickade-rv-add-on"
+  },
+  {
+    "ID": 424,
+    "Real Name": "LST Party Bus",
+    "In-Game Name": "Festival Bus",
+    "Category": "Service",
+    "Spawn Name": "pbus2",
+    "URL": "https://www.gta5-mods.com/vehicles/lst-party-bus-template-unlocked"
+  },
+  {
+    "ID": 425,
+    "Real Name": "AH-6M Little Bird",
+    "In-Game Name": "Nagasaki Buzzard Attack",
+    "Category": "Helicopters",
+    "Spawn Name": "buzzard",
+    "URL": "https://www.gta5-mods.com/vehicles/ah-6m-little-bird-add-on"
+  },
+  {
+    "ID": 426,
+    "Real Name": "MH-6 Little Bird",
+    "In-Game Name": "Nagasaki Buzzard",
+    "Category": "Helicopters",
+    "Spawn Name": "buzzard2",
+    "URL": "https://www.gta5-mods.com/vehicles/mh-6-little-bird-troop-version"
+  },
+  {
+    "ID": 427,
+    "Real Name": "Airbus EC-135",
+    "In-Game Name": "Maibatsu Frogger",
+    "Category": "Helicopters",
+    "Spawn Name": "frogger",
+    "URL": "https://www.gta5-mods.com/vehicles/airbus-ec-135-t2-add-on"
+  },
+  {
+    "ID": 428,
+    "Real Name": "UH-60 Black Hawk",
+    "In-Game Name": "Western Annihilator",
+    "Category": "Helicopters",
+    "Spawn Name": "annihilator",
+    "URL": "https://www.gta5-mods.com/vehicles/uh-60-black-hawk-mega-pack-add-on-vehfuncs-v-tuning-lod"
+  },
+  {
+    "ID": 429,
+    "Real Name": "Augusta Westland AW109 VIP",
+    "In-Game Name": "Buckingham Volatus",
+    "Category": "Helicopters",
+    "Spawn Name": "volatus",
+    "URL": "https://libertycity.net/files/gta-5/198803-augusta-westland-aw109-vip.html"
+  },
+  {
+    "ID": 430,
+    "Real Name": "Eurocopter MH-65 Dolphin US Coast Guard",
+    "In-Game Name": "Buckingham SuperVolito",
+    "Category": "Helicopters",
+    "Spawn Name": "supervolito",
+    "URL": "https://libertycity.net/files/gta-5/103238-eurocopter-mh-65-dolphin-us-coast-guard-replace-1.0.html"
+  },
+  {
+    "ID": 431,
+    "Real Name": "RAH-66 Comanche Stealth",
+    "In-Game Name": "Akula",
+    "Category": "Helicopters",
+    "Spawn Name": "akula",
+    "URL": "https://libertycity.net/files/gta-5/103584-rah-66-comanche-stealth-attack-helicopter-add-on.html"
+  },
+  {
+    "ID": 432,
+    "Real Name": "Sikorsky S-64E Skycrane",
+    "In-Game Name": "HVY Skylift",
+    "Category": "Helicopters",
+    "Spawn Name": "skylift",
+    "URL": "https://www.gta5-mods.com/vehicles/sikorsky-s-64e-fire-fighting-helicopter-add-on-replace"
+  },
+  {
+    "ID": 433,
+    "Real Name": "CH-47D Chinook",
+    "In-Game Name": "Jetsam Cargobob",
+    "Category": "Helicopters",
+    "Spawn Name": "cargobob2",
+    "URL": "https://www.gta5-mods.com/vehicles/ch-47d-chinook-us-army-royal-air-force-add-on"
+  },
+  {
+    "ID": 434,
+    "Real Name": "MH-X Ghosthawk",
+    "In-Game Name": "Annihilator Stealth",
+    "Category": "Helicopters",
+    "Spawn Name": "annihilator2",
+    "URL": "https://de.gta5-mods.com/vehicles/mh-x-ghosthawk-armed-and-unarmed-add-on"
+  },
+  {
+    "ID": 435,
+    "Real Name": "AS-350 Ecureuil LA County Sheriff",
+    "In-Game Name": "Buckingham Conada",
+    "Category": "Helicopters",
+    "Spawn Name": "conada",
+    "URL": "https://libertycity.net/files/gta-5/115476-as-350-ecureuil-la-county-sheriff-add-on-1.0.html"
+  },
+  {
+    "ID": 436,
+    "Real Name": "AW-159 Wildcat",
+    "In-Game Name": "Weaponized Conada",
+    "Category": "Helicopters",
+    "Spawn Name": "conada2",
+    "URL": "https://www.gta5-mods.com/vehicles/aw-159-wildcat-royal-navy-add-on"
+  },
+  {
+    "ID": 437,
+    "Real Name": "1964 Ford Fairlane 500",
+    "In-Game Name": "Vapid Blade",
+    "Category": "Muscle",
+    "Spawn Name": "blade",
+    "URL": "https://www.gta5-mods.com/vehicles/1964-ford-fairlane-500-addon-tuning-extras-lods-jazim_hammad"
+  },
+  {
+    "ID": 438,
+    "Real Name": "Ringbrothers 1966 Chevrolet Chevelle Recoil",
+    "In-Game Name": "Albany Buccaneer",
+    "Category": "Muscle",
+    "Spawn Name": "buccaneer",
+    "URL": "https://www.gta5-mods.com/vehicles/ringbrothers-1966-chevrolet-chevelle-recoil-add-on-legacy-enhanced"
+  },
+  {
+    "ID": 439,
+    "Real Name": "Aston Martin Victor",
+    "In-Game Name": "Dewbauchee Champion",
+    "Category": "Super",
+    "Spawn Name": "champion",
+    "URL": "https://www.gta5-mods.com/vehicles/aston-martin-victor"
+  },
+  {
+    "ID": 440,
+    "Real Name": "HMMWV M966",
+    "In-Game Name": "HVY Insurgent Pick-Up Custom",
+    "Category": "Off-Road",
+    "Spawn Name": "insurgent3",
+    "URL": "https://libertycity.net/files/gta-5/104101-hmmwv-m966-add-on.html"
+  },
+  {
+    "ID": 441,
+    "Real Name": "M35A2 6x6 2 1/2 Ton Truck",
+    "In-Game Name": "HVY Barracks",
+    "Category": "Emergency",
+    "Spawn Name": "barracks3",
+    "URL": "https://libertycity.net/files/gta-5/98207-m35a2-6x6-2-12-ton-truck-replace-1.0.html"
+  },
+  {
+    "ID": 442,
+    "Real Name": "MH-60L Black Hawk",
+    "In-Game Name": "Buckingham Valkyrie",
+    "Category": "Helicopters",
+    "Spawn Name": "valkyrie2",
+    "URL": "https://www.gta5-mods.com/vehicles/mh-60l-black-hawk"
+  },
+  {
+    "ID": 443,
+    "Real Name": "CH-46E Seaknight (2in1)",
+    "In-Game Name": "Western Company",
+    "Category": "Helicopters",
+    "Spawn Name": "cargobob4",
+    "URL": "https://www.gta5-mods.com/vehicles/ch-46e-seaknight"
+  },
+  {
+    "ID": 444,
+    "Real Name": "MH-47G Chinook",
+    "In-Game Name": "Western Company Cargobob",
+    "Category": "Helicopters",
+    "Spawn Name": "cargobob3",
+    "URL": "https://www.gta5-mods.com/vehicles/mh-47g-chinook"
+  },
+  {
+    "ID": 445,
+    "Real Name": "AS-350 Ecureuil",
+    "In-Game Name": "Maibatsu Frogger",
+    "Category": "Helicopters",
+    "Spawn Name": "frogger2",
+    "URL": "https://www.gta5-mods.com/vehicles/as-350-ecureuil"
+  },
+  {
+    "ID": 446,
+    "Real Name": "Augusta Westland AW109 Medical",
+    "In-Game Name": "Buckingham SuperVolito Carbon",
+    "Category": "Helicopters",
+    "Spawn Name": "supervolito2",
+    "URL": "https://www.gta5-mods.com/vehicles/augusta-westland-aw109-medical-add-on-vehfuncs-v"
+  },
+  {
+    "ID": 447,
+    "Real Name": "toyota tundra trd pro 2020",
+    "In-Game Name": "Vapid Contender",
+    "Category": "SUVs",
+    "Spawn Name": "contender",
+    "URL": "https://www.gta5-mods.com/vehicles/toyota-tundra-trd-pro-2020"
+  },
+  {
+    "ID": 448,
+    "Real Name": "Vapid Radius",
+    "In-Game Name": "2016 Dodge Journey Crossroad",
+    "Category": "SUVs",
+    "Spawn Name": "radi",
+    "URL": "https://www.gta5-mods.com/vehicles/2016-dodge-journey-crossroad"
+  },
+  {
+    "ID": 449,
+    "Real Name": "Land Rover Range Rover SV Autobiography LWB'15",
+    "In-Game Name": "Gallivanter Baller LE LWB (Armored)",
+    "Category": "SUVs",
+    "Spawn Name": "baller6",
+    "URL": "https://www.gta5-mods.com/vehicles/land-rover-range-rover-sv-autobiography-lwb-15"
+  },
+  {
+    "ID": 450,
+    "Real Name": "1958 Chevrolet Bel Air Impala",
+    "In-Game Name": "Declasse Tornado",
+    "Category": "Sports Classic",
+    "Spawn Name": "tornado",
+    "URL": "https://www.gta5-mods.com/vehicles/1958-chevrolet-bel-air-impala-pack-add-on-template-extras-lods"
+  },
+  {
+    "ID": 451,
+    "Real Name": "1958 Edsel Citation Convertible",
+    "In-Game Name": "Declasse Tornado",
+    "Category": "Sports Classic",
+    "Spawn Name": "tornado2",
+    "URL": "https://www.gta5-mods.com/vehicles/1958-edsel-citation-convertible-add-on"
+  },
+  {
+    "ID": 452,
+    "Real Name": "Chevrolet Impala",
+    "In-Game Name": "Declasse Tornado",
+    "Category": "Sports Classic",
+    "Spawn Name": "tornado3",
+    "URL": "https://www.gta5-mods.com/vehicles/1985-chevrolet-impala-rusty-textures-replace-old-edition"
+  },
+  {
+    "ID": 453,
+    "Real Name": "1957 Ford Fairlane 500 Sunliner",
+    "In-Game Name": "Declasse Tornado Custom",
+    "Category": "Sports Classic",
+    "Spawn Name": "tornado5",
+    "URL": "https://www.gta5-mods.com/vehicles/1957-ford-fairlane-500-sunliner-add-on-lods-vehfuncsv-extras"
+  },
+  {
+    "ID": 454,
+    "Real Name": "Ford Thunderbird 1957",
+    "In-Game Name": "Vapid Peyote",
+    "Category": "Sports Classic",
+    "Spawn Name": "peyote",
+    "URL": "https://www.gtaall.com/gta-5/cars/223783-ford-thunderbird-1957.html"
+  },
+  {
+    "ID": 455,
+    "Real Name": "Rolls-Royce Phantom 7 EWB",
+    "In-Game Name": "Truffade Z-Type",
+    "Category": "Sports Classic",
+    "Spawn Name": "ztype",
+    "URL": "https://libertycity.net/files/gta-5/217079-rolls-royce-phantom-7-ewb-final-version.html"
+  },
+  {
+    "ID": 456,
+    "Real Name": "Jeep Wrangler Unlimited Rubicon 392 (JL) 2021",
+    "In-Game Name": "Canis Mesa (2)",
+    "Category": "SUVs",
+    "Spawn Name": "mesa2",
+    "URL": "https://www.gta5-mods.com/vehicles/2024-jeep-wrangler-rubicon-addon-fivem-unlocked"
+  },
+  {
+    "ID": 457,
+    "Real Name": "1986 Lotus 98T",
+    "In-Game Name": "Ocelot R88",
+    "Category": "Open Wheel",
+    "Spawn Name": "formula",
+    "URL": "https://www.gta5-mods.com/vehicles/1986-lotus-98t-add-on-replace-liveries-template"
+  },
+  {
+    "ID": 458,
+    "Real Name": "Augusta Westland AW109 VIP",
+    "In-Game Name": "Buckingham Swift Deluxe (Gold Edition)",
+    "Category": "Helicopters",
+    "Spawn Name": "swift2",
+    "URL": "https://libertycity.net/files/gta-5/198803-augusta-westland-aw109-vip.html"
+  },
+  {
+    "ID": 459,
+    "Real Name": "Oldsmobile 442 '1970",
+    "In-Game Name": "Declasse Stallion",
+    "Category": "Muscle",
+    "Spawn Name": "stalion",
+    "URL": "https://www.gta5-mods.com/vehicles/oldsmobile-442-1970-replace-tuning"
+  },
+  {
+    "ID": 460,
+    "Real Name": "1959 Chevrolet Impala Convertible",
+    "In-Game Name": "Declasse Voodoo",
+    "Category": "Muscle",
+    "Spawn Name": "voodoo",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-impala-convertible"
+  },
+  {
+    "ID": 461,
+    "Real Name": "1969 Nova 4-Pack",
+    "In-Game Name": "Declasse Tampa",
+    "Category": "Muscle",
+    "Spawn Name": "tampa",
+    "URL": "https://www.gta5-mods.com/vehicles/1969-nova-4-pack-add-on-template-lods"
+  },
+  {
+    "ID": 462,
+    "Real Name": "Chevrolet Monte Carlo 1980",
+    "In-Game Name": "Declasse Tahoma Coupe",
+    "Category": "Muscle",
+    "Spawn Name": "tahoma",
+    "URL": "https://www.gtaall.com/gta-5/cars/225760-chevrolet-monte-carlo-1980.html"
+  },
+  {
+    "ID": 463,
+    "Real Name": "Ford Five-Window Coupe 1932",
+    "In-Game Name": "Vapid Hotknife",
+    "Category": "Muscle",
+    "Spawn Name": "hotknife",
+    "URL": "https://www.gtaall.com/gta-5/cars/174667-ford-five-window-coupe-1932hot-rod-add-on-v01.html"
+  },
+  {
+    "ID": 464,
+    "Real Name": "2018 Audi e-tron GT",
+    "In-Game Name": "Överflöd Imorgon",
+    "Category": "Sports",
+    "Spawn Name": "imorgon",
+    "URL": "https://www.gta5-mods.com/vehicles/2018-audi-e-tron-gt-tuning-add-on-fivem-altv"
+  },
+  {
+    "ID": 465,
+    "Real Name": "Jaguar F-Type R&SVR",
+    "In-Game Name": "Ocelot Lynx",
+    "Category": "Sports",
+    "Spawn Name": "lynx",
+    "URL": "https://www.gtaall.com/gta-5/cars/89931-jaguar-f-type-rsvr.html"
+  },
+  {
+    "ID": 466,
+    "Real Name": "2009 Aston Martin V12 Vantage",
+    "In-Game Name": "Dewbauchee Rapid GT (E-C)",
+    "Category": "Sports",
+    "Spawn Name": "rapidgt",
+    "URL": "https://www.gta5-mods.com/vehicles/nfshp-2009-aston-martin-v12-vantage-add-on-template"
+  },
+  {
+    "ID": 467,
+    "Real Name": "Spyker C8 Aileron",
+    "In-Game Name": "Pfister Neo",
+    "Category": "Sports",
+    "Spawn Name": "neo",
+    "URL": "https://www.gta5-mods.com/vehicles/spyker-c8-aileron"
+  },
+  {
+    "ID": 468,
+    "Real Name": "Maserati Alfieri 2014 Concept",
+    "In-Game Name": "Lampadati Furore GT",
+    "Category": "Sports",
+    "Spawn Name": "furoregt",
+    "URL": "https://www.gta5-mods.com/vehicles/maserati-alfieri-2014-concept-car-add-on-hq-1-0"
+  },
+  {
+    "ID": 469,
+    "Real Name": "Ferrari GTC4 Lusso",
+    "In-Game Name": "Grotti Bestia GTS",
+    "Category": "Sports",
+    "Spawn Name": "bestiagts",
+    "URL": "https://www.gta5-mods.com/vehicles/ferrari-gtc4lusso-add-on-replace"
+  },
+  {
+    "ID": 470,
+    "Real Name": "Ford GPA Jeep",
+    "In-Game Name": "Karin Technical Aqua (E2)",
+    "Category": "Off-Road",
+    "Spawn Name": "technical2",
+    "URL": "https://libertycity.net/files/gta-5/119190-ford-gpa-jeep-addon-1.html"
+  },
+  {
+    "ID": 471,
+    "Real Name": "1989 Chevrolet Suburban",
+    "In-Game Name": "Declasse Rancher XL",
+    "Category": "Off-Road",
+    "Spawn Name": "rancherxl",
+    "URL": "https://libertycity.net/files/gta-5/117548-1989-chevrolet-suburban-add-on-version-1.0.html"
+  },
+  {
+    "ID": 472,
+    "Real Name": "2021 Ford Bronco Wildtrak",
+    "In-Game Name": "Declasse Draugur",
+    "Category": "Off-Road",
+    "Spawn Name": "draugur",
+    "URL": "https://es.gta5-mods.com/vehicles/2021-ford-bronco-wildtrak-add-on-fivem"
+  },
+  {
+    "ID": 473,
+    "Real Name": "Freightliner M2 Crew Cab",
+    "In-Game Name": "MTL Flatbed",
+    "Category": "Commercial",
+    "Spawn Name": "flatbed",
+    "URL": "https://www.gta5-mods.com/vehicles/freightliner-m2-crew-cab-flatbed-add-on-script-beta"
+  },
+  {
+    "ID": 474,
+    "Real Name": "Grave Digger 'The Liberator'",
+    "In-Game Name": "Vapid Liberator",
+    "Category": "Off-Road",
+    "Spawn Name": "monster",
+    "URL": "https://libertycity.net/file/130991"
+  },
+  {
+    "ID": 475,
+    "Real Name": "Monster Jam: Grave Digger!",
+    "In-Game Name": "Cheval Marshall",
+    "Category": "Off-Road",
+    "Spawn Name": "marshall",
+    "URL": "https://libertycity.net/files/gta-5/112380-monster-jam-grave-digger-replacetemplate-1.0.html"
+  },
+  {
+    "ID": 476,
+    "Real Name": "2003 Dodge Ram SRT 10",
+    "In-Game Name": "Vapid Sandking SWB",
+    "Category": "Off-Road",
+    "Spawn Name": "sandking2",
+    "URL": "https://www.gta5-mods.com/vehicles/2003-dodge-ram-srt-10-offroad-version-fivem-replace-kreyz-designs"
+  },
+  {
+    "ID": 477,
+    "Real Name": "2017 Chevrolet Silverado",
+    "In-Game Name": "Apocalypse Bruiser",
+    "Category": "Off-Road",
+    "Spawn Name": "bruiser",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-chevy-silverado-replace-locked-drowsyhd"
+  },
+  {
+    "ID": 478,
+    "Real Name": "2022 Toyota Land Cruiser 70 Series Pickup",
+    "In-Game Name": "Duneloader",
+    "Category": "Off-Road",
+    "Spawn Name": "dloader",
+    "URL": "https://www.gta5-mods.com/vehicles/2022-toyota-land-cruiser-70-series-pickup-add-on-fivem-tuning-debadged"
+  },
+  {
+    "ID": 479,
+    "Real Name": "Portuguese LASO / Mercedes-Benz Arocs SLT",
+    "In-Game Name": "JoBuilt Hauler Custom",
+    "Category": "Commercial",
+    "Spawn Name": "hauler2",
+    "URL": "https://www.gta5-mods.com/vehicles/portuguese-laso-mercedes-benz-arocs-slt-trailer-special-transport-addon-replace-reflective"
+  },
+  {
+    "ID": 480,
+    "Real Name": "Scania R730 Streamline 4x2",
+    "In-Game Name": "MTL Packer",
+    "Category": "Commercial",
+    "Spawn Name": "packer",
+    "URL": "https://zh.gta5-mods.com/vehicles/scania-r730-streamline-4x2"
+  },
+  {
+    "ID": 481,
+    "Real Name": "MV-22B Osprey HMX-1 Presidential Fleet",
+    "In-Game Name": "Benefactor Terrorbyte",
+    "Category": "Planes",
+    "Spawn Name": "avenger2",
+    "URL": "https://www.gta5-mods.com/vehicles/mv-22b-osprey-hmx-1-presidential-fleet"
+  },
+  {
+    "ID": 482,
+    "Real Name": "de Havilland Canada DHC-6-300 Twin Otter Seaplane",
+    "In-Game Name": "Dodo",
+    "Category": "Planes",
+    "Spawn Name": "dodo",
+    "URL": "https://fr.gta5-mods.com/vehicles/de-havilland-canada-dhc-6-300-twin-otter-seaplane-add-on-i-liveries"
+  },
+  {
+    "ID": 483,
+    "Real Name": "Ford Ranger Raptor 2019",
+    "In-Game Name": "Bravado Bison (Commercial Variant)",
+    "Category": "Vans",
+    "Spawn Name": "bison2",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-ranger-raptor-2019-add-on-replace-the-ufx"
+  },
+  {
+    "ID": 484,
+    "Real Name": "1934 Chrysler Airflow",
+    "In-Game Name": "Albany Roosevelt",
+    "Category": "Sports Classic",
+    "Spawn Name": "btype",
+    "URL": "https://www.gta5-mods.com/vehicles/1934-chrysler-airflow-add-on-replace-lods"
+  },
+  {
+    "ID": 485,
+    "Real Name": "Volkswagen Passat Old Iraqi Taxi",
+    "In-Game Name": "Weeny Dynasty",
+    "Category": "Sports Classic",
+    "Spawn Name": "dynasty",
+    "URL": "https://hu.gta5-mods.com/vehicles/volkswagen-passat-pointer-lse-1-6-old-iraqi-taxi"
+  },
+  {
+    "ID": 486,
+    "Real Name": "2012 Mercedes-Benz CLS 63 AMG",
+    "In-Game Name": "Lurcher",
+    "Category": "Muscle",
+    "Spawn Name": "lurcher",
+    "URL": "https://www.gta5-mods.com/vehicles/2012-mercedes-benz-cls-63-amg-shooting-brake-addon"
+  },
+  {
+    "ID": 487,
+    "Real Name": "Volvo V90",
+    "In-Game Name": "Vulcar Fagaloa",
+    "Category": "Sports Classic",
+    "Spawn Name": "fagaloa",
+    "URL": "https://libertycity.net/file/219305"
+  },
+  {
+    "ID": 488,
+    "Real Name": "2008 BMW Z4M (E86) Coupe",
+    "In-Game Name": "Schyster Fusilade",
+    "Category": "Sports",
+    "Spawn Name": "fusilade",
+    "URL": "https://www.gta5-mods.com/vehicles/bmw-z4m-coupe-2008"
+  },
+  {
+    "ID": 489,
+    "Real Name": "2015 Jaguar XKR-S GT",
+    "In-Game Name": "Dewbauchee Rapid GT Cabrio",
+    "Category": "Sports",
+    "Spawn Name": "rapidgt2",
+    "URL": "https://www.gta5-mods.com/vehicles/2015-jaguar-xkr-s-gt"
+  },
+  {
+    "ID": 490,
+    "Real Name": "Mazda MX-5 Miata",
+    "In-Game Name": "Dinka RT3000",
+    "Category": "Sports",
+    "Spawn Name": "rt3000",
+    "URL": "https://www.gta5-mods.com/vehicles/1994-mazda-mx-5-miata-na6c"
+  },
+  {
+    "ID": 491,
+    "Real Name": "1989 Chevrolet Caprice Sedan",
+    "In-Game Name": "Bravado Greenwood",
+    "Category": "Muscle",
+    "Spawn Name": "greenwood",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-caprice-1989"
+  },
+  {
+    "ID": 492,
+    "Real Name": "1932 Ford V-8 Coupe",
+    "In-Game Name": "Hustler",
+    "Category": "Muscle",
+    "Spawn Name": "hustler",
+    "URL": "https://libertycity.net/file/192651"
+  },
+  {
+    "ID": 493,
+    "Real Name": "1955 Chevrolet 150",
+    "In-Game Name": "Clique",
+    "Category": "Muscle",
+    "Spawn Name": "clique",
+    "URL": "https://www.gta5-mods.com/vehicles/chevrolet-150-55"
+  },
+  {
+    "ID": 494,
+    "Real Name": "1971 Ford Mustang Mach 1",
+    "In-Game Name": "Vapid Imperator",
+    "Category": "Muscle",
+    "Spawn Name": "imperator",
+    "URL": "https://www.gta5-mods.com/vehicles/1971-ford-mustang-mach-1"
+  },
+  {
+    "ID": 495,
+    "Real Name": "1952 Hudson Hornet",
+    "In-Game Name": "Hermes",
+    "Category": "Muscle",
+    "Spawn Name": "hermes",
+    "URL": "https://www.gta5-mods.com/vehicles/1952-hudson-hornet-add-on-extras-lods-template"
+  },
+  {
+    "ID": 496,
+    "Real Name": "1972 AMC Javelin Ringbrothers Defiant",
+    "In-Game Name": "Deviant",
+    "Category": "Muscle",
+    "Spawn Name": "deviant",
+    "URL": "https://www.gta5-mods.com/vehicles/1972-amc-javelin-ringbrothers-defiant-add-on"
+  },
+  {
+    "ID": 497,
+    "Real Name": "2005 Mercedes-Benz SLR McLaren",
+    "In-Game Name": "Infernus",
+    "Category": "Super",
+    "Spawn Name": "infernus",
+    "URL": "https://www.gta5-mods.com/vehicles/2005-mercedes-benz-slr-mclaren-add-on-template-extras"
+  },
+  {
+    "ID": 498,
+    "Real Name": "Ferrari Enzo",
+    "In-Game Name": "Cheetah",
+    "Category": "Super",
+    "Spawn Name": "cheetah",
+    "URL": "https://t.me/libertycity_files_bot?start=MTg4MDIx"
+  },
+  {
+    "ID": 499,
+    "Real Name": "2024 Rolls-Royce Spectre",
+    "In-Game Name": "Chino",
+    "Category": "Muscle",
+    "Spawn Name": "chino",
+    "URL": "https://www.gta5-mods.com/vehicles/2024-rolls-royce-spectre-add-on-fivem"
+  },
+  {
+    "ID": 500,
+    "Real Name": "2017 Toyota Land Cruiser v6",
+    "In-Game Name": "Slamvan",
+    "Category": "Muscle",
+    "Spawn Name": "slamvan",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-toyota-land-cruiser-v6-add-on-oiv-tuning-livery-replace"
+  },
+  {
+    "ID": 501,
+    "Real Name": "2008 Bentley Brooklands",
+    "In-Game Name": "Virgo",
+    "Category": "Muscle",
+    "Spawn Name": "virgo",
+    "URL": "https://www.gta5-mods.com/vehicles/2008-bentley-brooklands-add-on-rhd"
+  },
+  {
+    "ID": 502,
+    "Real Name": "Hyundai I20 2021",
+    "In-Game Name": "Asbo",
+    "Category": "Compacts",
+    "Spawn Name": "asbo",
+    "URL": "https://www.gta5-mods.com/vehicles/hyundai-i20-2021-addon"
+  },
+  {
+    "ID": 503,
+    "Real Name": "Toyota Prius",
+    "In-Game Name": "Dilettante",
+    "Category": "Compacts",
+    "Spawn Name": "dilettante2",
+    "URL": "https://www.gta5-mods.com/paintjobs/security-variant-of-the-toyota-prius-used-by-merryweather-security-guards-paintjob"
+  },
+  {
+    "ID": 504,
+    "Real Name": "1975 Buick Lesabre Slab",
+    "In-Game Name": "Manana Custom",
+    "Category": "Muscle",
+    "Spawn Name": "manana2",
+    "URL": "https://libertycity.net/file/222978"
+  },
+  {
+    "ID": 505,
+    "Real Name": "Pontiac Grand Ville 1972",
+    "In-Game Name": "Impaler",
+    "Category": "Muscle",
+    "Spawn Name": "impaler",
+    "URL": "https://www.gta5-mods.com/vehicles/pontiac-grand-ville-1972-add-on-lods"
+  },
+  {
+    "ID": 506,
+    "Real Name": "Buick Regal GNX",
+    "In-Game Name": "Buccaneer Custom",
+    "Category": "Muscle",
+    "Spawn Name": "buccaneer2",
+    "URL": "https://libertycity.net/file/199128"
+  },
+  {
+    "ID": 507,
+    "Real Name": "1970 Ford Torino GT",
+    "In-Game Name": "Sabre Turbo Custom",
+    "Category": "Muscle",
+    "Spawn Name": "sabregt2",
+    "URL": "https://www.gta5-mods.com/vehicles/1970-ford-torino"
+  },
+  {
+    "ID": 508,
+    "Real Name": "Buick Riviera 1963",
+    "In-Game Name": "Chino Custom",
+    "Category": "Muscle",
+    "Spawn Name": "chino2",
+    "URL": "https://www.gta5-mods.com/vehicles/buick-riviera-1963"
+  },
+  {
+    "ID": 509,
+    "Real Name": "Pagani Zonda R",
+    "In-Game Name": "Annis RE-7B",
+    "Category": "Super",
+    "Spawn Name": "le7b",
+    "URL": "https://www.gta5-mods.com/vehicles/pagani-zonda-r"
+  },
+  {
+    "ID": 510,
+    "Real Name": "1993 McLaren F1",
+    "In-Game Name": "Progen GP1",
+    "Category": "Super",
+    "Spawn Name": "gp1",
+    "URL": "https://www.gta5-mods.com/vehicles/1993-mclaren-f1-add-on"
+  },
+  {
+    "ID": 511,
+    "Real Name": "Bugatti Vision Gran Turismo",
+    "In-Game Name": "Truffade Nero Custom",
+    "Category": "Super",
+    "Spawn Name": "nero2",
+    "URL": "https://www.gta5-mods.com/vehicles/bugatti-vision-gran-turismo-add-on"
+  },
+  {
+    "ID": 512,
+    "Real Name": "W Motors Fenyr SuperSport",
+    "In-Game Name": "Pegassi Reaper",
+    "Category": "Super",
+    "Spawn Name": "reaper",
+    "URL": "https://libertycity.net/file/229840"
+  },
+  {
+    "ID": 513,
+    "Real Name": "2017 NIO EP9",
+    "In-Game Name": "Coil Cyclone",
+    "Category": "Super",
+    "Spawn Name": "cyclone",
+    "URL": "https://www.gta5-mods.com/vehicles/2017-nio-ep9-add-on-template-auto-spoiler-hq"
+  },
+  {
+    "ID": 514,
+    "Real Name": "Mercedes-Benz Sauber C9 1989",
+    "In-Game Name": "Benefactor LM87",
+    "Category": "Super",
+    "Spawn Name": "lm87",
+    "URL": "https://www.gta5-mods.com/vehicles/mercedes-benz-sauber-c9-63-1989-add-on-replace-dirtmap-hq"
+  },
+  {
+    "ID": 515,
+    "Real Name": "Scuderia Glickenhaus SCG003",
+    "In-Game Name": "Overflod Autarch",
+    "Category": "Super",
+    "Spawn Name": "autarch",
+    "URL": "https://www.gta5-mods.com/vehicles/scuderia-glickenhaus-scg003-add-on"
+  },
+  {
+    "ID": 516,
+    "Real Name": "2001 Chevrolet Silverado 2500HD",
+    "In-Game Name": "Vapid Utility Truck",
+    "Category": "Utility",
+    "Spawn Name": "utillitruck3",
+    "URL": "https://libertycity.net/file/207624"
+  },
+  {
+    "ID": 517,
+    "Real Name": "1999 Ford F-450 Box Truck",
+    "In-Game Name": "Vapid  Truck",
+    "Category": "Utility",
+    "Spawn Name": "utillitruck2",
+    "URL": "https://t.me/libertycity_files_bot?start=MTA2Mzg0"
+  },
+  {
+    "ID": 518,
+    "Real Name": "URAL-4320",
+    "In-Game Name": "Vetir",
+    "Category": "Military",
+    "Spawn Name": "vetir",
+    "URL": "https://www.gta5-mods.com/vehicles/ural-4320-add-on-fivem"
+  },
+  {
+    "ID": 519,
+    "Real Name": "M270 MLRS",
+    "In-Game Name": "Future Shock Scarab",
+    "Category": "Military",
+    "Spawn Name": "scarab2",
+    "URL": "https://libertycity.net/files/gta-5/130829-m270-mlrs.html#"
+  },
+  {
+    "ID": 520,
+    "Real Name": "Gulfstream IV Private Jet",
+    "In-Game Name": "Shamal",
+    "Category": "Planes",
+    "Spawn Name": "shamal",
+    "URL": "https://www.gta5-mods.com/vehicles/gulfstream-iv-private-jet-add-on"
+  },
+  {
+    "ID": 521,
+    "Real Name": "Rockwell OV-10 Bronco",
+    "In-Game Name": "Pyro",
+    "Category": "Planes",
+    "Spawn Name": "pyro",
+    "URL": "https://www.gta5-mods.com/vehicles/ov-10-bronco-add-on"
+  },
+  {
+    "ID": 522,
+    "Real Name": "Supermarine Spitfire Mk.IIB",
+    "In-Game Name": "Howard NX-25",
+    "Category": "Planes",
+    "Spawn Name": "howard",
+    "URL": "https://www.gta5-mods.com/vehicles/supermarine-spitfire-mk-iib"
+  },
+  {
+    "ID": 523,
+    "Real Name": "Kyushu J7W1 Shinden",
+    "In-Game Name": "LF-22 Starling",
+    "Category": "Planes",
+    "Spawn Name": "starling",
+    "URL": "https://www.gta5-mods.com/vehicles/kyushu-j7w1-shinden-add-on"
+  },
+  {
+    "ID": 524,
+    "Real Name": "Messerschmitt BF 109 E-3",
+    "In-Game Name": "Alpha-Z1",
+    "Category": "Planes",
+    "Spawn Name": "alphaz1",
+    "URL": "https://www.gta5-mods.com/vehicles/messerschmitt-bf-109-e-3-add-on"
+  },
+  {
+    "ID": 525,
+    "Real Name": "Mitsubishi Fuso",
+    "In-Game Name": "Mule Custom",
+    "Category": "Commercial",
+    "Spawn Name": "mule3",
+    "URL": "https://libertycity.net/file/233478"
+  },
+  {
+    "ID": 526,
+    "Real Name": "Mobile Station – Mitsubishi Fuso",
+    "In-Game Name": "Mule - Ramp door",
+    "Category": "Commercial",
+    "Spawn Name": "mule2",
+    "URL": "https://gta5mod.net/gta-5-mods/vehicles/trucks/portuguese-siresp-mobile-station-mitsubishi-fuso-addon-non-els-1-0/"
+  },
+  {
+    "ID": 527,
+    "Real Name": "GMC Sierra 2020",
+    "In-Game Name": "Bravado Bison",
+    "Category": "Vans",
+    "Spawn Name": "bison3",
+    "URL": "https://www.gta5-mods.com/vehicles/gmc-sierra-2020"
+  },
+  {
+    "ID": 528,
+    "Real Name": "Jeep Kaiser m715",
+    "In-Game Name": "Bodhi",
+    "Category": "Vans",
+    "Spawn Name": "bodhi2",
+    "URL": "https://t.me/libertycity_files_bot?start=MjA0Njgz"
+  },
+  {
+    "ID": 529,
+    "Real Name": "Ford RS200 1985",
+    "In-Game Name": "GB200",
+    "Category": "Sports",
+    "Spawn Name": "gb200",
+    "URL": "https://www.gta5-mods.com/vehicles/ford-rs200-1985-add-on-replace"
+  },
+  {
+    "ID": 530,
+    "Real Name": "1986 Chevrolet K30 Dually Single Cab",
+    "In-Game Name": "Apocalypse Brutus",
+    "Category": "Off-Road",
+    "Spawn Name": "brutus",
+    "URL": "https://www.gta5-mods.com/vehicles/1986-chevrolet-k30-dually-single-cab-replace-fivem-addon"
+  }
+]
