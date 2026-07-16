@@ -6,7 +6,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 
 # ============= إعدادات =============
 
-ADMIN_PASSWORD = "00664501984831"  # غير كلمة المرور
+ADMIN_PASSWORD = "230230409409"  # غير كلمة المرور
 DATA_FILE = "vehicle-registry-export-2026-07-15.json"
 
 def load_cars():
